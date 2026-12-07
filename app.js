@@ -96,7 +96,7 @@ function showMapFallback(container,message,offerSearch=false){
 // 捷運（官方配色）＋台鐵北北基桃路線：資料來自 OpenStreetMap，畫在街道文字下方、車站與景點圖標之下
 function addMetroLines(map){
   if(map.getSource('mrt-lines'))return;
-  map.addSource('mrt-lines',{type:'geojson',data:'./data/mrt-lines.json?v=red-line-20261106'});
+  map.addSource('mrt-lines',{type:'geojson',data:'./data/central-south-mrt-lines.json?v=city-transit-20261207'});
   const beforeId=(map.getStyle().layers.find(layer=>layer.type==='symbol')||{}).id;
   const isTra=['==',['get','kind'],'tra'], isMrt=['!=',['get','kind'],'tra'];
   const round={'line-join':'round','line-cap':'round'};
@@ -115,7 +115,7 @@ function addStationLayer(map){
   if(!map||map.getLayer('mrt-station-dot'))return;
   addMetroLines(map);
   // 車站點位自備（跟路線同色）；轉乘站（多條線）用深灰色外框並放大
-  map.addSource('rail-stations',{type:'geojson',data:'./data/rail-stations.json?v=snap-20261107'});
+  map.addSource('rail-stations',{type:'geojson',data:'./data/central-south-rail-stations.json?v=city-transit-20261207'});
   const single=['!',['get','multi']], multi=['get','multi'];
   map.addLayer({id:'mrt-station-dot',type:'circle',source:'rail-stations',minzoom:11,filter:single,
     paint:{'circle-radius':['interpolate',['linear'],['zoom'],11,2.5,13,4,15,6.5],'circle-color':'#FFFFFF','circle-stroke-color':['get','color'],'circle-stroke-width':['interpolate',['linear'],['zoom'],11,1.5,15,3]}});
