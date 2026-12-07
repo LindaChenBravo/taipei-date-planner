@@ -1,0 +1,4591 @@
+{
+  "date": "2026-12-08",
+  "baseCommit": "e2f153d186d564a8049038fcaaf426fde211e5ff",
+  "backupBranch": "backup/before-nangang-taipai-20261208",
+  "inputMentions": 160,
+  "inputWhiteMentions": 32,
+  "inputBlackMentions": 128,
+  "originalSpotCount": 1334,
+  "newSpotCount": 84,
+  "updatedExistingCount": 13,
+  "finalSpotCount": 1418,
+  "counts": {
+    "已收錄，保留": 39,
+    "新增": 84,
+    "補強既有": 13,
+    "合併重複": 3,
+    "未收錄": 21
+  },
+  "classificationNote": "白底以南港美食清單處理；春來蚵仔麵線、劉家麵線依實際地址保留信義、汐止行政區，避免錯標位置。黑底已處理店家加入台派；無法確認者列未收錄。",
+  "scopeNote": "既有地點零刪除、原介紹全文保留；舊資料超過50字不裁短，新卡介紹均50字內。營業查核為網頁資料查核，不代表電話或現場確認。",
+  "items": [
+    {
+      "index": 1,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "板前屋炭烤鰻魚飯",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "板前屋炭烤鰻魚飯",
+      "address": "台北市南港區研究院路一段88號",
+      "coords": [
+        25.052514120495,
+        121.616038922973
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "evidenceUrls": [
+        "https://marsfood.tw/eeltaipei-nangang/"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 2,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "南港傳統大腸圈",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "南港傳統大腸圈",
+      "address": "台北市南港區興中路28巷35號",
+      "coords": [
+        25.055459102176,
+        121.606121706593
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "大腸圈搭粗米粉湯與黑白切，主打傳統古早味小吃。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/61147e15a627283f8183580b"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市南港區南港里興中路28巷35號, 11579",
+      "geocodeScore": 100
+    },
+    {
+      "index": 3,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "老眷村煎餅",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "老眷村煎餅",
+      "address": "台北市南港區興中路56巷27號",
+      "coords": [
+        25.0563571,
+        121.6059555
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/571a68ab2756dd504a104283",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "老麵餅皮現包現煎，可選蘿蔔絲、韭菜、高麗菜或紅豆餡。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/571a68ab2756dd504a104283-%E8%80%81%E7%9C%B7%E6%9D%91%E7%85%8E%E9%A4%85"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 4,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "木西製甜所",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "木西製甜所 Moosi",
+      "address": "台北市南港區舊莊街一段3巷36號1樓",
+      "coords": [
+        25.0426047,
+        121.6186268
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "南港",
+      "types": [
+        "甜點",
+        "台派",
+        "美食"
+      ],
+      "evidenceUrls": [
+        "https://localtaiwan.net/business/mu-xi-zhi-tian-suo-moosi-dou-hua-tian-tang-cuo-bing-nangang-taipei"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 5,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "老眷村的蘿蔔絲餅",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "合併重複",
+      "canonicalName": "老眷村煎餅",
+      "reason": "同一店家別稱或跨圖重複，不重複新增。"
+    },
+    {
+      "index": 6,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "成德市場外面的小蒸餃攤",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "只有成德市場外的位置描述，未能唯一確認攤名與攤位。"
+    },
+    {
+      "index": 7,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "欣丼食堂",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "欣丼食堂",
+      "address": "台北市南港區南港路二段290號",
+      "coords": [
+        25.054507839984,
+        121.595914392544
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "以炒飯為主的食堂，曾獲電視節目介紹。",
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=GPcLBBishOA"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市南港區東新里南港路二段290號, 11578",
+      "geocodeScore": 100
+    },
+    {
+      "index": 8,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "紳士漢堡",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "紳士漢堡 Gentlemen's Burger Club",
+      "address": "台北市南港區南港路一段173號",
+      "coords": [
+        25.055203789405,
+        121.612978187209
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "美式漢堡專門店，提供漢堡與外帶餐點。",
+      "evidenceUrls": [
+        "https://guava.failover.uber.com/tw-en/store/%E7%B4%B3%E5%A3%AB%E6%BC%A2%E5%A0%A1%E4%B8%A8%E5%8D%97%E6%B8%AF%E5%BF%85%E5%90%83%E7%9A%84%E7%BE%8E%E5%BC%8F%E6%BC%A2%E5%A0%A1/FHrRyx-HU6iDfSlQ3_Wiug?diningMode=DELIVERY&pl=JTdCJTIyYWRkcmVzcyUyMiUzQSUyMkRpc3RyaXRvJTIwTW9yJUMzJUExbiUyMiUyQyUyMnJlZmVyZW5jZSUyMiUzQSUyMkNoSUpZVTZtWTZLbmlZVVI4OW45VUlGRDYtbyUyMiUyQyUyMnJlZmVyZW5jZVR5cGUlMjIlM0ElMjJnb29nbGVfcGxhY2VzJTIyJTJDJTIybGF0aXR1ZGUlMjIlM0ExNC41MDMwNzc5JTJDJTIybG9uZ2l0dWRlJTIyJTNBLTkwLjU0MjYzMjglN0Q%3D"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市南港區南港里南港路一段173號, 11552",
+      "geocodeScore": 100
+    },
+    {
+      "index": 9,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "同德路上後山埤捷運站對面的金仙滷肉飯",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "同名金仙有多分店，未確認圖片指定的後山埤同德路分店，避免套用南港路分店。"
+    },
+    {
+      "index": 10,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "闞記涼麵",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "闞記涼麵",
+      "address": "台北市南港區興華路108號",
+      "coords": [
+        25.0565395,
+        121.6055756
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/57570e992756dd0894fa07f3",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "麻醬涼麵可搭小腸豬血湯、綜合羹，另有滷肉飯與黑白切。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/57570e992756dd0894fa07f3-%E9%97%9E%E8%A8%98%E6%B6%BC%E9%BA%B5"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 11,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "阿來甜不辣",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "阿來甜不辣",
+      "address": "台北市南港區同德路45號",
+      "coords": [
+        25.0455556,
+        121.5844444
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559dd253c03a103ee86caf97",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "甜不辣搭蘿蔔與特製醬，也可加冬粉，另有炸餛飩。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559dd253c03a103ee86caf97-%E9%98%BF%E4%BE%86%E7%94%9C%E4%B8%8D%E8%BE%A3"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 12,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "林記麻醬麵",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "林記麻醬麵",
+      "address": "台北市南港區同德路100號",
+      "coords": [
+        25.046147184934,
+        121.586755151668
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress",
+      "area": "南港",
+      "types": [
+        "美食",
+        "早餐"
+      ],
+      "evidenceUrls": [
+        "https://anise.tw/287964"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 13,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "永吉涼麵",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "永吉涼麵",
+      "address": "台北市南港區同德路21號",
+      "coords": [
+        25.0450358,
+        121.5837982
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559db50dc03a103ee86c9dd8",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "涼麵可選原味、肉燥或榨菜肉絲，搭味噌綜合湯。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559db50dc03a103ee86c9dd8-%E6%B0%B8%E5%90%89%E6%B6%BC%E9%BA%B5"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 14,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "珍好鍋貼",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "珍好鍋貼",
+      "address": "台北市南港區玉成街128號",
+      "coords": [
+        25.0450157,
+        121.582871
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/5bd1276a2261396c5d2bad39",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "現煎鍋貼配酸辣湯或魚丸湯，玉成街的鍋貼老店。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5bd1276a2261396c5d2bad39"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 15,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "細川涼麵",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "查到細川麵館舊食記，但缺近期可交叉確認的營業狀態。"
+    },
+    {
+      "index": 16,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "南港炒牛肉",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "南港炒牛肉店",
+      "address": "台北市南港區興東街7之1號",
+      "coords": [
+        25.0556835,
+        121.6127891
+      ],
+      "coordinateSource": "https://footinder.app/places/6429af68a99b7dfe5fe9fd46",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5ba995fe23679c6d5eaaa3a3-%E5%8D%97%E6%B8%AF%E7%82%92%E7%89%9B%E8%82%89%E5%BA%97"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 17,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "食讚麵店",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "食讚牛肉麵",
+      "address": "台北市南港區興中路12巷5號",
+      "coords": [
+        25.055075546287,
+        121.607110938806
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "巷內牛肉麵店，也有水餃、餛飩湯與滷味小菜。",
+      "evidenceUrls": [
+        "https://www.bizlion.com.tw/bizlion/Store/Detail?storeId=6024"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市南港區南港里興中路12巷5號, 11579",
+      "geocodeScore": 100
+    },
+    {
+      "index": 18,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "阿春鵝肉",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "阿春鵝肉",
+      "address": "台北市南港區研究院路二段5巷3號",
+      "coords": [
+        25.047303719934,
+        121.6157215003
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "evidenceUrls": [
+        "https://auntie.tw/chung-goose/"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市南港區中研里研究院路二段5巷3號, 11564",
+      "geocodeScore": 100
+    },
+    {
+      "index": 19,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "木西豆花",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "合併重複",
+      "canonicalName": "木西製甜所 Moosi",
+      "reason": "同一店家別稱或跨圖重複，不重複新增。"
+    },
+    {
+      "index": 20,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "春來麵線",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "春來蚵仔麵線",
+      "address": "台北市信義區忠孝東路五段743巷7號",
+      "coords": [
+        25.0435095,
+        121.5810441
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "市政府",
+      "types": [
+        "美食",
+        "早餐"
+      ],
+      "evidenceUrls": [
+        "https://chunlaikezai.weebly.com/"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市信義區永春里忠孝東路五段743巷7號, 11062",
+      "geocodeScore": 100
+    },
+    {
+      "index": 21,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "碗粿",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "只有餐點名稱「碗粿」，沒有可唯一識別的店名。"
+    },
+    {
+      "index": 22,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "老張碳烤燒餅店",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "南港老張燒餅店",
+      "address": "台北市南港區忠孝東路七段602號",
+      "coords": [
+        25.052934892035,
+        121.615387649096
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d0bdec03a103ee86c3758"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 23,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "給冷鴿手作甜點",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "給冷鴿手作甜點",
+      "address": "台北市南港區中南街127號",
+      "coords": [
+        25.0519491,
+        121.6153757
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/5ae0c4002756dd33f62951e4",
+      "area": "南港",
+      "types": [
+        "美食",
+        "甜點"
+      ],
+      "note": "巷弄手作甜點店，可選檸檬塔、抹茶乳酪與提拉米蘇。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5ae0c4002756dd33f62951e4-%E7%B5%A6%E5%86%B7%E9%B4%BF%E6%89%8B%E4%BD%9C%E7%94%9C%E9%BB%9E"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 24,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "陶膳日式料理",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "陶膳日本料理",
+      "address": "台北市南港區園區街20號1樓",
+      "coords": [
+        25.059118180098,
+        121.613141969598
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "園區街的日本料理店，無菜單料理採預約制，板前座位有限。",
+      "evidenceUrls": [
+        "https://sites.google.com/view/taoshan/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市南港區三重里園區街20號, 11560",
+      "geocodeScore": 100
+    },
+    {
+      "index": 25,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "正宗泰式料理",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "正宗泰國菜小吃",
+      "address": "台北市南港區南港路二段123號",
+      "coords": [
+        25.054186603545,
+        121.596614868192
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/579f8eb02756dd715c15ef20-%E6%AD%A3%E5%AE%97%E6%B3%B0%E5%9C%8B%E8%8F%9C"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 26,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "邱家麵線臭豆腐",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "邱家麵線臭豆腐",
+      "address": "台北市南港區忠孝東路七段606號",
+      "coords": [
+        25.052970489762,
+        121.615449841362
+      ],
+      "coordinateSource": "Esri World Geocoding Service：StreetAddress",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/6546ee15927f80129c155e36-%E9%82%B1%E5%AE%B6%E9%BA%B5%E7%B7%9A%E8%87%AD%E8%B1%86%E8%85%90"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 27,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "無招牌麵攤",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "Omakase 無菜單麵攤",
+      "address": "台北市南港區南港路一段165巷1號",
+      "coords": [
+        25.054981627061,
+        121.61336249747
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/6304e456baf6d350e3b2f56b-%E7%84%A1%E6%8B%9B%E7%89%8C%E9%BA%B5%E6%94%A4"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 28,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "工地鹹水雞",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "公開資料有同德路31號、同德街33號等差異，缺近期營業與座標確認。"
+    },
+    {
+      "index": 29,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "卵食力蛋餅",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "卵食力手工蛋餅專賣店",
+      "address": "台北市南港區南港路一段158號",
+      "coords": [
+        25.055401183225,
+        121.612144774577
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "南港",
+      "types": [
+        "美食",
+        "早餐"
+      ],
+      "note": "手工蛋餅皮包高麗菜與冬粉，可加豬排、起司或火腿。",
+      "evidenceUrls": [
+        "https://footinder.com.tw/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80/48055/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市南港區南港里南港路一段158號, 11568",
+      "geocodeScore": 100
+    },
+    {
+      "index": 30,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "劉家麵線",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "劉家麵線（橫科市場）",
+      "address": "新北市汐止區力行街59巷1號",
+      "coords": [
+        25.049491019477,
+        121.616987000041
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "汐止",
+      "types": [
+        "美食",
+        "早餐"
+      ],
+      "note": "橫科市場巷內的早市麵線攤，賣完提早收攤。",
+      "evidenceUrls": [
+        "https://achu.tw/lius-vermicelli/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "新北市南港子力行街59巷1號, 221005",
+      "geocodeScore": 98.23
+    },
+    {
+      "index": 31,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "成德市場裡的海鮮麵",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "市場內有溫州大餛飩等販售海鮮麵，未能唯一對應圖片指的攤位。"
+    },
+    {
+      "index": 32,
+      "imageGroup": "南港美食（白底）",
+      "inputName": "無名牛排",
+      "requestedTypes": [
+        "美食"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "無名牛排（南港展覽館）",
+      "address": "台北市南港區南港路一段57號",
+      "coords": [
+        25.055014,
+        121.6160263
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/5c8875f6f5246842e944e437",
+      "area": "南港",
+      "types": [
+        "美食"
+      ],
+      "note": "提供牛排、櫻桃鴨胸與雞腿排，排餐可搭牛肉湯。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5c8875f6f5246842e944e437-%E7%84%A1%E5%90%8D%E7%89%9B%E6%8E%92"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 33,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Mo’s Kitchen",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "舊信義店已搬遷；北投新址只有不可靠轉載，未確認現址。"
+    },
+    {
+      "index": 34,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "二花早餐店",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "店名與光明路19號已確認，但未取得可靠店家座標；Esri僅回傳街段插值，故暫緩。",
+      "verifiedName": "美愛美大樹下二花早餐店",
+      "candidateAddress": "台北市北投區光明路19號",
+      "evidenceUrls": [
+        "https://chewmap.com/restaurants/restaurant-38469-8fc535f5?returnTo=%2Ffood%2Ftaipei%2Fbrunch"
+      ]
+    },
+    {
+      "index": 35,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "北投甜甜圈",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "查到DoDo.Donut大同街舊推薦，但通稱可能指不同攤位，尚缺可確認的現況。"
+    },
+    {
+      "index": 36,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "轉角小市場",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "轉角小市場",
+      "address": "台北市北投區光明路148之1號",
+      "coords": [
+        25.134336499094,
+        121.50245684269
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "北投",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "新北投站附近的餐館；餐點與當日供應請向店家確認。",
+      "evidenceUrls": [
+        "https://footinder.com.tw/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80/7328/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市北投區長安里光明路148之1號, 11246",
+      "geocodeScore": 100
+    },
+    {
+      "index": 37,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "張媽媽素食",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "張媽媽素食",
+      "address": "台北市北投區育仁路47號",
+      "coords": [
+        25.13346683473,
+        121.498005716828
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "北投",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "已從中正街遷到育仁路，供應素食早午晚餐。",
+      "evidenceUrls": [
+        "https://yiai.merit-times.com/lifestyle/restaurants/959"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市北投區大同里育仁路47號, 11249",
+      "geocodeScore": 100
+    },
+    {
+      "index": 38,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "泉源咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "泉源咖啡煎焙所",
+      "address": "台北市北投區溫泉路29號",
+      "coords": [
+        25.13392,
+        121.50341
+      ],
+      "coordinateSource": "Uber Eats店家頁結構化座標：https://www.ubereats.com/tw/store/泉源咖啡煎焙所/AcRltVqyWBeVC4xUaHjSaQ",
+      "area": "北投",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "note": "自家煎焙咖啡店，提供單品手沖及咖啡豆。",
+      "evidenceUrls": [
+        "https://www.ubereats.com/tw/store/%E6%B3%89%E6%BA%90%E5%92%96%E5%95%A1%E7%85%8E%E7%84%99%E6%89%80/AcRltVqyWBeVC4xUaHjSaQ"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 39,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "金李朴韓式料理",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "金李朴韓國小館",
+      "address": "台北市北投區知行路281號",
+      "coords": [
+        25.121507116184,
+        121.467266679493
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "北投／關渡",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "關渡韓式小館，提供石鍋拌飯、海鮮煎餅與銅板烤肉。",
+      "evidenceUrls": [
+        "https://www.ubereats.com/tw/store/%E9%87%91%E6%9D%8E%E6%9C%B4%E9%9F%93%E5%9C%8B%E5%B0%8F%E9%A4%A8/PxY2CFEaSz6VHOZ6aYB1QA"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市北投區關渡里知行路281號, 11260",
+      "geocodeScore": 100
+    },
+    {
+      "index": 40,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "阿村雞商",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "阿村雞商行",
+      "address": "台北市北投區清江路40號",
+      "coords": [
+        25.131015966242,
+        121.501898775577
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "北投",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "清江路的雞肉零售店，提供禽肉選購。",
+      "evidenceUrls": [
+        "https://tw-company.info/business/00627400"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市北投區清江里清江路40號, 11264",
+      "geocodeScore": 100
+    },
+    {
+      "index": 41,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "上清料理",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "大興街與泉源路合作店資訊並存，未確認圖片所指營業據點。"
+    },
+    {
+      "index": 42,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "蒙滷食堂",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "蒙滷食堂（關渡店）",
+      "address": "台北市北投區中央北路四段469號",
+      "coords": [
+        25.1286297,
+        121.4697387
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/6201ddbc873d790b45dbefee",
+      "area": "北投／關渡",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "關渡站附近的台式餐館，供應中式合菜與鍋物。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/6201ddbc873d790b45dbefee-%E8%92%99%E6%BB%B7%E9%A3%9F%E5%A0%82"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 43,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Doors 門片咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "DOORS 門片咖啡",
+      "address": "台北市士林區天玉街38巷7號",
+      "coords": [
+        25.1207096,
+        121.5290746
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559d7533c03a103ee86c7a78",
+      "area": "天母",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "咖啡搭早午餐與荷蘭小鬆餅，也有生酮餐點及甜點。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d7533c03a103ee86c7a78-DOORS-Coffee-%E9%96%80%E7%89%87%E5%92%96%E5%95%A1"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 44,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "醬子義大利麵",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "醬子義大利麵（士林店）",
+      "address": "台北市士林區文林路110巷7號",
+      "coords": [
+        25.088008043863,
+        121.526580211486
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "士林",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "士林夜市巷內的義大利麵店，提供多種醬汁與配料選擇。",
+      "evidenceUrls": [
+        "https://www.foodpanda.com.tw/chain/cm2zn/jiang-zi-yi-da-li-mian"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市士林區仁勇里文林路110巷7號, 11163",
+      "geocodeScore": 100
+    },
+    {
+      "index": 45,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Parasite Coffee",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "查到活動場地及B1地址，未確認固定店面與常態營業狀態。"
+    },
+    {
+      "index": 46,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "MoreCafe",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "MoreCafe 摸咖啡",
+      "address": "台北市士林區文林路587巷19號",
+      "coords": [
+        25.097892403183,
+        121.521960525551
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "士林",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "note": "文林路巷弄咖啡館，空間寬敞，可帶寵物同行。",
+      "evidenceUrls": [
+        "https://www.woowa.tw/restaurant/7202"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市士林區福佳里文林路587巷19號, 11160",
+      "geocodeScore": 100
+    },
+    {
+      "index": 47,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Cafe 43",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "Café 43（士東市場）",
+      "address": "台北市士林區士東路100號1樓43號攤",
+      "coords": [
+        25.111925469298,
+        121.529276837376
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "天母",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "note": "士東市場43號攤，供應自家調配義式綜合豆與單品手沖咖啡。",
+      "evidenceUrls": [
+        "https://www.shi-dong.com.tw/_tw/Data-in.php?id=221"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市士林區蘭雅里士東路100號, 11154",
+      "geocodeScore": 100
+    },
+    {
+      "index": 48,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "懷念有機豆花",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "查到克強路6號登記及早年食記，缺近期可確認的營業狀態。"
+    },
+    {
+      "index": 49,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "老街切仔麵",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "老街切仔麵",
+      "address": "台北市士林區福華路167號",
+      "coords": [
+        25.1041705,
+        121.5219341
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559d5bacc03a103ee86c68ee",
+      "area": "士林",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "芝山站附近的切仔麵老店，乾粿仔條可搭炸豆腐與炸燒肉。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d5bacc03a103ee86c68ee"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 50,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "鴨香飽",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "鴨香飽",
+      "address": "台北市內湖區內湖路一段285巷59弄3號",
+      "coords": [
+        25.0837381,
+        121.5671016
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "內湖",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/640b3189d20d874a5186f09c-%E9%B4%A8%E9%A6%99%E9%A3%BD"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "unresolved": "公開來源對3號／5號記載不一致，原址與座標保留，待店家確認。"
+    },
+    {
+      "index": 51,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "青三代雞肉",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "青三代（內湖外帶店）",
+      "address": "台北市內湖區文湖街73號1樓",
+      "coords": [
+        25.086645062588,
+        121.563611292077
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "承襲青菜園的白斬雞與雞湯料理，以外帶及冷凍宅配為主。",
+      "evidenceUrls": [
+        "https://www.cing-san-dai.com/paper/contact_index.php"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市內湖區西安里文湖街73號, 11445",
+      "geocodeScore": 100
+    },
+    {
+      "index": 52,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "八九十手作",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "八九十手作",
+      "address": "台北市內湖區康寧路三段99巷17弄28之1號",
+      "coords": [
+        25.072899202384,
+        121.609967072313
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖／東湖",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "葫洲站周邊的手作咖啡甜點店，也提供禮盒。",
+      "evidenceUrls": [
+        "https://team-taiwan.app/stores/%E5%8F%B0%E5%8C%97%E5%B8%82/%E5%88%86%E9%A1%9E/%E5%92%96%E5%95%A1%E5%BA%97/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市內湖區明湖里康寧路三段99巷17弄28之1號, 11485",
+      "geocodeScore": 100
+    },
+    {
+      "index": 53,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "家辣",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "家辣麻辣鴨血（東湖店）",
+      "address": "台北市內湖區康寧路三段99巷33號",
+      "coords": [
+        25.072474826627,
+        121.610388262947
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖／東湖",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "東湖巷內的麻辣鴨血店，提供鴨血與麻辣小吃外帶。",
+      "evidenceUrls": [
+        "https://www.ubereats.com/tw/store/%E5%AE%B6%E8%BE%A3%E9%BA%BB%E8%BE%A3%E9%B4%A8%E8%A1%80-%E6%9D%B1%E6%B9%96%E5%BA%97/ATm1S5qXVHOwFYbMEKzoXA"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市內湖區明湖里康寧路三段99巷33號, 11485",
+      "geocodeScore": 100
+    },
+    {
+      "index": 54,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "懶的鳥小姐",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "懶的鳥小姐",
+      "address": "台北市內湖區東湖路113巷5弄21號",
+      "coords": [
+        25.069280650965,
+        121.614510147653
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖／東湖",
+      "types": [
+        "美食",
+        "早餐",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/601929ff2261393617d72fcc"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 55,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "阿財香菇肉羹",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "阿財香菇肉羹（內湖店）",
+      "address": "台北市內湖區內湖路二段426號",
+      "coords": [
+        25.083288655189,
+        121.592047652971
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.ubereats.com/tw/store/阿財香菇肉羹/jwMcT-PsWYasS5II-tkG4Q"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 56,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "素配灶咖",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "素配灶咖（內湖店）",
+      "address": "台北市內湖區內湖路二段424號",
+      "coords": [
+        25.083260952999,
+        121.592012784254
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://yiai.merit-times.com/lifestyle/restaurants/764"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 57,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "阿龐師手撥法養生館",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "阿龐師手撥法養生堂",
+      "address": "台北市內湖區成功路四段303號",
+      "coords": [
+        25.084487099705,
+        121.598026213049
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "按摩",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.atshop.com.tw/faq.php?CNo=4"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 58,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "布夏拉提咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "布夏拉提咖啡",
+      "address": "台北市內湖區康寧路一段76號",
+      "coords": [
+        25.079965649676,
+        121.592450151961
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/55a6771ec03a104df53ca47b-%E5%B8%83%E5%A4%8F%E6%8B%89%E6%8F%90%E5%92%96%E5%95%A1"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 59,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Tierra Casa西餐廳",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "Tierra Casa Restaurant",
+      "address": "台北市內湖區金龍路177號1樓",
+      "coords": [
+        25.086746190249,
+        121.588589782635
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "選用台灣在地食材製作創意西餐，提供義法風味料理。",
+      "evidenceUrls": [
+        "https://friendlystore.taipei/store/tw/pg1/3/company/8365"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市內湖區金瑞里金龍路177號, 11455",
+      "geocodeScore": 100
+    },
+    {
+      "index": 60,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Shu Cafe",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "Shu Café 自家烘焙咖啡館",
+      "address": "台北市內湖區成功路三段72號",
+      "coords": [
+        25.078060526903,
+        121.589597706492
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "文德站附近的自家烘焙咖啡館，可搭鮭魚菠菜鹹派。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/post/6a28fef7eb74c42e7d8e7697"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市內湖區紫陽里成功路三段72號, 11460",
+      "geocodeScore": 100
+    },
+    {
+      "index": 61,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "兩點車輪餅",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "兩點車輪餅",
+      "address": "台北市內湖區內湖路一段425號",
+      "coords": [
+        25.081447,
+        121.571565
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "內湖",
+      "types": [
+        "飲品",
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5ebea5952756dd5ff46ad913-%E5%85%A9%E9%BB%9E-%E6%89%8B%E4%BD%9C%E8%8C%B6%E9%A3%B2-%E8%BB%8A%E8%BC%AA%E9%A4%85-"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 62,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Timama Kitchen",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "Timama Kitchen",
+      "address": "台北市內湖區江南街71巷16弄32號",
+      "coords": [
+        25.07555551132,
+        121.577462722351
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/55a5f549c03a102ec1415a8e-Timama-Deli-Cafe"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 63,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "自家屋咖啡焙煎所",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "自家屋珈琲焙煎所",
+      "address": "台北市內湖區內湖路一段437巷4弄2號",
+      "coords": [
+        25.081758413036,
+        121.572108865516
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://kakapengpeng.com/cafe/6fad1ed3-1203-4d0a-af66-b9762867313c"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市內湖區麗山里內湖路一段437巷4弄2號, 11444",
+      "geocodeScore": 100
+    },
+    {
+      "index": 64,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Chill Cafe",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "CHILL CAFE 去喝咖啡",
+      "address": "台北市內湖區江南街115號",
+      "coords": [
+        25.07637354316,
+        121.576095047209
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.foodpanda.com.tw/chain/cd8qc/chill-cafe-qiu-ka-pei"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 65,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "安德威洋酒",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "安德威洋酒",
+      "address": "台北市內湖區港墘路73號",
+      "coords": [
+        25.081009615716,
+        121.57820209003
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "內湖",
+      "types": [
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://shop1688.com.tw/aom20210126002/"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 66,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "陽光廚房",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "查到環山路與陽光街兩組地址，尚未確認同一店家及現址。"
+    },
+    {
+      "index": 67,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "王記甘草芭樂",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "未確認內湖固定攤位或可回查的營業地點。"
+    },
+    {
+      "index": 68,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "木西製甜所",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "合併重複",
+      "canonicalName": "木西製甜所 Moosi",
+      "reason": "同一店家別稱或跨圖重複，不重複新增。"
+    },
+    {
+      "index": 69,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "書與咖啡&amp喵甜圈",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "書與咖啡&喵甜圈",
+      "address": "台北市南港區研究院路二段7之8號",
+      "coords": [
+        25.046865,
+        121.615528
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "南港",
+      "types": [
+        "咖啡",
+        "甜點",
+        "書店",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://food.timetables.tw/restaurant/ChIJ1ZAwuFqrQjQREgLj6Squj9U/"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市南港區中研里研究院路二段7之8號, 11564",
+      "geocodeScore": 100
+    },
+    {
+      "index": 70,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "陋巷咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "陋巷咖啡廳",
+      "address": "台北市南港區忠孝東路七段487巷5號",
+      "coords": [
+        25.053090795434,
+        121.611543121567
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "南港",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://metrobites.app/taipei/nangang/food/陋巷咖啡廳"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 71,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "薈福村茶",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "Hui Fu Teas 薈福村茶",
+      "address": "台北市南港區忠孝東路七段99號之E108",
+      "coords": [
+        25.0514899,
+        121.6001491
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "南港",
+      "types": [
+        "飲品",
+        "美食",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.walkerland.com.tw/subject/view/420759"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 72,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "RayNina Florist",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "相關商家索引無有效店家頁，未確認現址；不據此判定歇業。"
+    },
+    {
+      "index": 73,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "CUP咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "CUP 咖啡",
+      "address": "台北市松山區南京東路五段234號",
+      "coords": [
+        25.051164927451,
+        121.565947915225
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "松山",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "南京東路上的咖啡小店，黑板提供當日飲品與手作甜點。",
+      "evidenceUrls": [
+        "https://kakapengpeng.com/cafe/ff273ade-5cf1-41f3-943c-8679ef1de8b8"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市松山區新聚里南京東路五段234號, 10570",
+      "geocodeScore": 100
+    },
+    {
+      "index": 74,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "賽沃克咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "賽沃克咖啡專門店 SideWalk Espressobar",
+      "address": "台北市松山區光復南路17巷32之4號1樓",
+      "coords": [
+        25.0475148,
+        121.5592771
+      ],
+      "coordinateSource": "https://ifoodie.tw/restaurant/5c219e8d2261393f2473ee73",
+      "area": "松山",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5c219e8d2261393f2473ee73"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 75,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "茶焰手搖飲",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "茶焰",
+      "address": "台北市松山區八德路三段158巷20弄1之1號",
+      "coords": [
+        25.047205609757,
+        121.555132913196
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "松山",
+      "types": [
+        "飲品",
+        "台派"
+      ],
+      "note": "八德路巷內的手搖飲店，提供茶飲外帶。",
+      "evidenceUrls": [
+        "https://www.iyp.com.tw/tax/62124358"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市松山區復源里八德路三段158巷20弄1之1號, 10555",
+      "geocodeScore": 100
+    },
+    {
+      "index": 76,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "巧巧帶著走",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "À mon chouchou 巧巧帶著走",
+      "address": "台北市松山區新中街4巷1號",
+      "coords": [
+        25.0577971,
+        121.5608299
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/55a66174c03a104df53c9e51",
+      "area": "松山",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "法式外帶熟食小店，可選燉牛肉與鹹派；內用座位少。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/55a66174c03a104df53c9e51--mon-chouchou-%E5%B7%A7%E5%B7%A7%E5%B8%B6%E8%91%97%E8%B5%B0"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 77,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "美好文具店",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "美好文具室",
+      "address": "台北市松山區民生東路四段100號1樓",
+      "coords": [
+        25.058018935406,
+        121.553871017673
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "松山",
+      "types": [
+        "文創",
+        "台派"
+      ],
+      "note": "販售手帳、紙膠帶與文具選物，適合挑選拼貼與書寫用品。",
+      "evidenceUrls": [
+        "https://www.lovelyroom.tw/pages/about"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市松山區東昌里民生東路四段100號",
+      "geocodeScore": 100
+    },
+    {
+      "index": 78,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "阿草赤肉羹",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "阿草赤肉羹",
+      "address": "台北市松山區新東街35號",
+      "coords": [
+        25.0598514,
+        121.5657303
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559d9400c03a103ee86c8c5e",
+      "area": "松山",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "薄粉手工赤肉羹搭柴魚蛋花湯底，可配滷肉飯或炒米粉。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d9400c03a103ee86c8c5e"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 79,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "洪金寶臭豆腐",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "鴻金寶臭豆腐（台北總店）",
+      "address": "台北市松山區新東街30號",
+      "coords": [
+        25.05957579999999,
+        121.5660452
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/6899f910eb74c43790f30326",
+      "area": "松山",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "民生社區臭豆腐小店，供應臭豆腐與綠豆湯。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/6899f910eb74c43790f30326-%E9%B4%BB%E9%87%91%E5%AF%B6%E8%87%AD%E8%B1%86%E8%85%90%E7%BE%8E%E9%A3%9F-%E5%8F%B0%E5%8C%97%E7%B8%BD%E5%BA%97"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 80,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "阿成鵝肉",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "阿成鵝肉專賣店",
+      "address": "台北市松山區新東街41之8號",
+      "coords": [
+        25.0603747,
+        121.5655448
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559da2f0c03a103ee86c934b",
+      "area": "松山",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "民生社區鵝肉老店，可點鵝肉切盤、鵝油飯與鵝湯米粉。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559da2f0c03a103ee86c934b"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 81,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Peg配個咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "配個咖啡吧 PEG Coffee",
+      "address": "台北市信義區嘉興街309號",
+      "coords": [
+        25.023202269815,
+        121.554627652073
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "信義",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d93b1c03a103ee86c8c3d-%E9%85%8D%E5%80%8B%E5%92%96%E5%95%A1%E5%90%A7PEG-COFFEE-%E8%87%AA%E5%AE%B6%E7%83%98%E7%84%99"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市信義區黎平里嘉興街309號, 11054",
+      "geocodeScore": 100
+    },
+    {
+      "index": 82,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "徐家傳統豆花",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "富陽徐家傳統豆花",
+      "address": "台北市信義區富陽街71巷30號",
+      "coords": [
+        25.022202727861,
+        121.557767932097
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "信義",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "note": "以非基改黃豆製作鹽滷豆花，可搭花生、紅豆或綠豆。",
+      "evidenceUrls": [
+        "https://boss.5168.mx/listing/%E5%AF%8C%E9%99%BD%E5%BE%90%E5%AE%B6%E5%82%B3%E7%B5%B1%E8%B1%86%E8%8A%B1/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市信義區黎平里富陽街71巷30號, 11056",
+      "geocodeScore": 100
+    },
+    {
+      "index": 83,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "本然生活",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "本然生活 Nisarga Cafe",
+      "address": "台北市信義區虎林街164巷60弄17號",
+      "coords": [
+        25.038236973359,
+        121.574015497032
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "信義",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "住宅巷內老宅庭院咖啡館，提供咖啡與手作甜點；請輕聲交談。",
+      "evidenceUrls": [
+        "https://taipeiwalker.walkerland.com.tw/articles/view/1831"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市信義區安康里虎林街164巷60弄17號, 11075",
+      "geocodeScore": 100
+    },
+    {
+      "index": 84,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "駱師傅手工冰淇淋",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "駱師傅法式冰淇淋之家",
+      "address": "台北市信義區永吉路30巷101弄10號",
+      "coords": [
+        25.043461245971,
+        121.569258934618
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "市政府",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://icemaster.waca.tw/cn/about"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市信義區敦厚里永吉路30巷101弄10號, 11064",
+      "geocodeScore": 100
+    },
+    {
+      "index": 85,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "OH Snow網美旗艦店",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "OH Snow",
+      "address": "台北市信義區永吉路120巷72號1樓",
+      "coords": [
+        25.043042234631,
+        121.570113888742
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "市政府",
+      "types": [
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.google.com/maps/search/?api=1&query=OH%20Snow%20台北市信義區永吉路120巷72號1樓"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 86,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Woolloomooloo",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "Woolloomooloo",
+      "address": "台北市信義區信義路四段379號",
+      "coords": [
+        25.033255,
+        121.558137
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "信義",
+      "types": [
+        "美食",
+        "Good Eye",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d1878c03a103ee86c3d9e"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 87,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "嬉皮麵包",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "嬉皮麵包",
+      "address": "台北市中山區四平街7號",
+      "coords": [
+        25.053757953017,
+        121.530563040418
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "中山／赤峰街",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "note": "純素烘焙麵包店，提供無蛋奶麵包及甜點，品項依當日供應。",
+      "evidenceUrls": [
+        "https://www.1111.com.tw/corp/73132699"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中山區中吉里四平街7號, 10458",
+      "geocodeScore": 100
+    },
+    {
+      "index": 88,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "又一村水餃",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "又一村水餃麵食（遼寧創始店）",
+      "address": "台北市中山區遼寧街47號",
+      "coords": [
+        25.0488389,
+        121.5422626
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "中山／遼寧街",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5fdc2e5e2261392d3cf5ac97-%E5%8F%88%E4%B8%80%E6%9D%91%E6%B0%B4%E9%A4%83-%E9%BA%B5%E9%A3%9F"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 89,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "好人好事",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "好人好室 x 七二聚場",
+      "address": "台北市中山區中山北路二段72巷18之1號3樓",
+      "coords": [
+        25.0570018,
+        121.5215734
+      ],
+      "coordinateSource": "https://ifoodie.tw/restaurant/5b58bd512756dd1ee91b295c",
+      "area": "中山／赤峰街",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.walkerland.com.tw/article/view/360716"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市中山區民安里中山北路二段72巷18之1號, 10448",
+      "geocodeScore": 100
+    },
+    {
+      "index": 90,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "好土Home To",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "好土：home to",
+      "address": "台北市中山區中山北路二段72巷20號1樓",
+      "coords": [
+        25.056999067337,
+        121.521548303553
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "中山／赤峰街",
+      "types": [
+        "咖啡",
+        "書店",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://comma-lifestyle.ghost.io/hometo_bookstore/"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市中山區民安里中山北路二段72巷20號, 10448",
+      "geocodeScore": 100
+    },
+    {
+      "index": 91,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "麗芳老樓",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "麗芳老樓",
+      "address": "台北市中山區雙城街18巷15號",
+      "coords": [
+        25.0654963,
+        121.5232195
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/5cc15cdaf524681d242eb3bf",
+      "area": "中山／晴光",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "復古老宅餐酒館，供應龍蝦湯海鮮燉飯、手工麵與提拉米蘇。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5cc15cdaf524681d242eb3bf-%E9%BA%97%E8%8A%B3%E8%80%81%E6%A8%93"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 92,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "八八珈琲店",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "ハハ珈琲店 haha cafe",
+      "address": "台北市中山區雙城街47之1號",
+      "coords": [
+        25.067796635007,
+        121.524409550021
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "中山／晴光",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "note": "晴光商圈咖啡館，大片落地窗與長桌座位，可帶電腦工作。",
+      "evidenceUrls": [
+        "https://catcha-cafes.com/place/haha-cafe/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中山區圓山里雙城街47之1號, 10461",
+      "geocodeScore": 100
+    },
+    {
+      "index": 93,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "德惠珍味雞",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "德惠珍味雞",
+      "address": "台北市中山區德惠街167巷23號",
+      "coords": [
+        25.0675548,
+        121.5319203
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/55a6061bc03a102ec1415fcf",
+      "area": "中山／晴光",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "德惠街巷內的滷雞老店，雞肉可搭店家滷汁冷藏入味。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/55a6061bc03a102ec1415fcf-%E5%BE%B7%E6%83%A0%E7%8F%8D%E5%91%B3%E9%9B%9E"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 94,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Good Chill Hair",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "Good Chill hair salon",
+      "address": "台北市中山區中山北路二段26巷10之1號1樓",
+      "coords": [
+        25.053912054307,
+        121.521876119786
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "中山／赤峰街",
+      "types": [
+        "台派"
+      ],
+      "note": "中山站附近的髮廊，主打韓系燙髮與層次造型，建議先預約。",
+      "evidenceUrls": [
+        "https://www.salons10.org/TW/Zhongshan-District/104100228959480/Good-Chill-hair-salon"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中山區民安里中山北路二段26巷10號, 10445",
+      "geocodeScore": 98.18
+    },
+    {
+      "index": 95,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "旅徒咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "旅徒咖啡",
+      "address": "台北市中山區長春路146-1號2樓",
+      "coords": [
+        25.0547169,
+        121.5317199
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "中山／松江南京",
+      "types": [
+        "咖啡",
+        "台派",
+        "甜點"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5b165df2226139767ddc9f4a-%E6%97%85%E5%BE%92%E5%92%96%E5%95%A1"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 96,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "二會咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "二會咖啡廳 Gojiby",
+      "address": "台北市中山區華陰街21號2樓",
+      "coords": [
+        25.049225187418,
+        121.519989353381
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "中山／京站",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "藏在二樓老宅的咖啡館，可搭焦糖布丁與巴斯克起司蛋糕。",
+      "evidenceUrls": [
+        "https://app.koziapp.co/cafes/taipei-gojiby"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中山區民安里華陰街21號, 10444",
+      "geocodeScore": 100
+    },
+    {
+      "index": 97,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "佳佳牛排",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "佳佳牛排館",
+      "address": "台北市中山區大直街41號",
+      "coords": [
+        25.082624431272,
+        121.546460744714
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大直／內湖",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "大直的平價排餐館，沙拉吧另有鹹粥與炒飯。",
+      "evidenceUrls": [
+        "https://footinder.com.tw/%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80/42423/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中山區大直里大直街41號, 10463",
+      "geocodeScore": 100
+    },
+    {
+      "index": 98,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "吉時美髮",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "吉時美髮沙龍 GoodTime Salon",
+      "address": "台北市中山區復興南路一段30巷10號",
+      "coords": [
+        25.046514354202,
+        121.543200854931
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "南京復興",
+      "types": [
+        "台派"
+      ],
+      "note": "復興南路巷內的髮廊，提供剪染燙與造型服務，建議先預約。",
+      "evidenceUrls": [
+        "https://track-taiwan.tw/salon/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中山區埤頭里復興南路一段30巷10號, 10492",
+      "geocodeScore": 100
+    },
+    {
+      "index": 99,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "慢工快活咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "慢工快活咖啡（兒子店）",
+      "address": "台北市大同區迪化街一段21號1樓1329攤",
+      "coords": [
+        25.054500841095,
+        121.51032501902
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大稻埕",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.iceo.tw/2026/09/blog-post_887.html"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 100,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "瞳咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "瞳咖啡 See You Coffee",
+      "address": "台北市大同區迪化街一段21號1樓1307室",
+      "coords": [
+        25.054500841095,
+        121.51032501902
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大稻埕",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://nowhot01.com/seeucoffee/"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 101,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "爐鍋咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "爐鍋咖啡 Luguo Cafe 小藝埕",
+      "address": "台北市大同區迪化街一段32巷1號2樓",
+      "coords": [
+        25.054633,
+        121.509949
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "大稻埕",
+      "types": [
+        "咖啡",
+        "美食",
+        "文創",
+        "台派",
+        "甜點"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d064dc03a103ee86c34bf"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 102,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "ichijiku咖啡無花果",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "無花果珈琲 ichijiku cafe & living",
+      "address": "台北市大同區安西街19號",
+      "coords": [
+        25.059762580814,
+        121.510077249962
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大稻埕",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "大稻埕的日系咖啡館，供應手沖與甜點，店內禁帶外食。",
+      "evidenceUrls": [
+        "https://travel.yam.com/place/21008"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區大有里安西街19號, 10347",
+      "geocodeScore": 100
+    },
+    {
+      "index": 103,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "黑露咖啡館",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "黑露咖啡館 OLO Coffee Roasters",
+      "address": "台北市大同區南京西路18巷26之2號",
+      "coords": [
+        25.050803,
+        121.520048
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "中山／赤峰街",
+      "types": [
+        "咖啡",
+        "台派",
+        "甜點"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/57cf05af2756dd05d485a990-%E9%BB%91%E9%9C%B2%E5%92%96%E5%95%A1%E9%A4%A8-OLO-Coffee-Roa"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 104,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "萬福號",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "萬福號",
+      "address": "台北市大同區重慶北路二段29號1樓",
+      "coords": [
+        25.054925929315,
+        121.51436861675
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大橋頭／大同",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "圓環附近的傳統小吃老店，招牌是刈包與潤餅。",
+      "evidenceUrls": [
+        "https://www.fonfood.com/store/1969902"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區星明里重慶北路二段29號, 10356",
+      "geocodeScore": 100
+    },
+    {
+      "index": 105,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "赤埕養生湯品",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "赤埕（迪化街概念店）",
+      "address": "台北市大同區永昌街1號",
+      "coords": [
+        25.055605324477,
+        121.510813516337
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大稻埕",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "老宅裡的養生湯品餐館，也提供預約制私廚台菜。",
+      "evidenceUrls": [
+        "https://itwmap.com/food/13113"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區永樂里永昌街1號, 10344",
+      "geocodeScore": 100
+    },
+    {
+      "index": 106,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "菸花",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "菸花 Op.118.2",
+      "address": "台北市大同區迪化街一段14巷37號",
+      "coords": [
+        25.0540175,
+        121.5093578
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "大稻埕",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/616f92dc781cc0521622490d"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 107,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "笑貓咖哩",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "笑貓咖哩（承德店）",
+      "address": "台北市大同區承德路一段24巷18號",
+      "coords": [
+        25.0505766,
+        121.5161057
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/66e58d77927f802229c5e403",
+      "area": "大橋頭／大同",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "自炒香料與蔬菜熬煮咖哩，可選唐揚雞咖哩，飯後搭貓咪布丁。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/66e58d77927f802229c5e403"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 108,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "吃咖",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "吃咖 Chikafe",
+      "address": "台北市大同區長安西路220巷1號",
+      "coords": [
+        25.051245938545,
+        121.514728200396
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大橋頭／大同",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "手作起司蛋糕搭咖啡，可事先預留季節甜點，寵物友善。",
+      "evidenceUrls": [
+        "https://www.findglocal.com/TW/Taipei/100330542435892/%E5%90%83%E5%92%96"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區建明里長安西路220巷1號, 10349",
+      "geocodeScore": 100
+    },
+    {
+      "index": 109,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "珈飛咖啡小賣所",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "未能確認正式名稱、固定地址及營業狀態。"
+    },
+    {
+      "index": 110,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "阿川蚵仔麵線",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "阿川蚵仔麵線",
+      "address": "台北市大同區民生西路198-17號",
+      "coords": [
+        25.0569791,
+        121.5162818
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "大稻埕",
+      "types": [
+        "美食",
+        "早餐",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d1dadc03a103ee86c40b5"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 111,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "瑞益手藝公司",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "瑞益手藝（台北店）",
+      "address": "台北市大同區延平北路一段65號",
+      "coords": [
+        25.051231395943,
+        121.512024114613
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大橋頭／大同",
+      "types": [
+        "手作",
+        "文創",
+        "台派"
+      ],
+      "note": "販售毛線、串珠、拼豆與手工藝材料，也有手作教學。",
+      "evidenceUrls": [
+        "https://biz.ipickup.com.tw/bizlion/Store/Detail?storeId=10664"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區建功里延平北路一段65號, 10341",
+      "geocodeScore": 100
+    },
+    {
+      "index": 112,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "PuffMomo餅乾泡芙",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "未找到可交叉確認的店家頁、地址及營業狀態。"
+    },
+    {
+      "index": 113,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "物豐餐飲專業",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "物豐餐飲專業",
+      "address": "台北市大同區迪化街一段179號",
+      "coords": [
+        25.058888725498,
+        121.509593446511
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大稻埕",
+      "types": [
+        "台派"
+      ],
+      "note": "迪化街的餐飲食材行，提供香料、調味料與專業餐飲用品。",
+      "evidenceUrls": [
+        "https://www.wnlfood.com.tw/page/4-about"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區大有里迪化街一段179號, 10347",
+      "geocodeScore": 100
+    },
+    {
+      "index": 114,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "極度剪髮",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "極度剪髮 SAM Supercut",
+      "address": "台北市大同區赤峰街42之1號1樓",
+      "coords": [
+        25.056941064567,
+        121.519683162458
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大橋頭／大同",
+      "types": [
+        "台派"
+      ],
+      "note": "赤峰街的剪髮工作室，造訪前建議先詢問預約方式。",
+      "evidenceUrls": [
+        "https://www-ws.gov.taipei/001/Upload/409/relfile/10162/9373024/962c5368-8570-487c-b0de-10b923405047.pdf#page=2"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區光能里赤峰街42之1號, 10353",
+      "geocodeScore": 100
+    },
+    {
+      "index": 115,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "A.B.D coffee & life",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "A.B.D. Coffee & Life",
+      "address": "台北市中正區林森南路3巷1號",
+      "coords": [
+        25.04434,
+        121.52363
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "中正",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://vocus.cc/article/69d71658fd897800014ba743"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。",
+      "geocodeMatchedAddress": "台北市中正區幸福里林森南路3巷1號, 10050",
+      "geocodeScore": 100
+    },
+    {
+      "index": 116,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "蘭鄉排骨飯",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "蘭鄉排骨飯",
+      "address": "台北市中正區青島東路25之2號",
+      "coords": [
+        25.043324872406,
+        121.524641225824
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "善導寺",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "善導寺附近的便當店，炸排骨飯搭每日配菜。",
+      "evidenceUrls": [
+        "https://tripo.wingzero.tw/zh-TW/article/212"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中正區幸福里青島東路25之2號, 10050",
+      "geocodeScore": 100
+    },
+    {
+      "index": 117,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "左轉有書",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "左轉有書",
+      "address": "台北市中正區鎮江街3-1號",
+      "coords": [
+        25.0444475,
+        121.5216671
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "華山／忠孝新生",
+      "types": [
+        "書店",
+        "咖啡",
+        "文創",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://readingpass.openbook.org.tw/node/66163"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 118,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "這島深夜咖啡甜點",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "這島 深夜咖啡甜點",
+      "address": "台北市中正區重慶南路二段19巷2號1樓",
+      "coords": [
+        25.032461003881,
+        121.514501721372
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "中正",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "中正紀念堂附近的咖啡甜點店，適合晚間喝咖啡與吃甜點。",
+      "evidenceUrls": [
+        "https://kyliechen.tw/%E3%80%8C%E6%8D%B7%E9%81%8B%EF%BC%9A%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82%E7%AB%99%E3%80%8D%E9%80%99%E5%B3%B6-%E6%B7%B1%E5%A4%9C%E5%92%96%E5%95%A1%E7%94%9C%E9%BB%9E%E5%BA%97/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中正區龍福里重慶南路二段19巷2號, 10066",
+      "geocodeScore": 100
+    },
+    {
+      "index": 119,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "喫茶銀河",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "喫茶銀河 Kissa Ginga",
+      "address": "台北市中正區衡陽路84巷3號",
+      "coords": [
+        25.041862984673,
+        121.51096816245
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "中正",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "note": "巷內的日式復古咖啡館，暖黃燈光與老物件營造喫茶店氣氛。",
+      "evidenceUrls": [
+        "https://www.mirrormedia.mg/story/20240215food001"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中正區建國里衡陽路84巷3號, 10043",
+      "geocodeScore": 100
+    },
+    {
+      "index": 120,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "尖蚪咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "尖蚪咖啡",
+      "address": "台北市中正區汀州路三段230巷57號",
+      "coords": [
+        25.0104604,
+        121.5318927
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559d1177c03a103ee86c39d1",
+      "area": "公館",
+      "types": [
+        "咖啡",
+        "美食",
+        "台派"
+      ],
+      "note": "寶藏巖聚落內的咖啡空間，可點貓飯、烤飯糰與宇治檸檬冰茶。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d1177c03a103ee86c39d1"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 121,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "有隻貓咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "有隻貓咖啡",
+      "address": "台北市中正區汀州路三段69號",
+      "coords": [
+        25.01791,
+        121.52841
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "台電大樓",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://travel.yam.com/place/13878"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 122,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "奧創髮型印象店",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "奧創髮型印象店",
+      "address": "台北市中正區羅斯福路四段86號2樓",
+      "coords": [
+        25.014028402518,
+        121.534793806046
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "公館",
+      "types": [
+        "台派"
+      ],
+      "note": "公館商圈的髮廊，提供剪髮、染燙與頭皮保養服務。",
+      "evidenceUrls": [
+        "https://team-taiwan.app/stores/%E5%8F%B0%E5%8C%97%E5%B8%82/%E4%B8%AD%E6%AD%A3%E5%8D%80/%E5%88%86%E9%A1%9E/%E7%BE%8E%E5%AE%B9%E7%BE%8E%E9%AB%AE%E7%BE%8E%E7%94%B2/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市中正區水源里羅斯福路四段86號, 10091",
+      "geocodeScore": 100
+    },
+    {
+      "index": 123,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "厝邊",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "Tsubi Coffee 厝邊咖啡",
+      "address": "台北市萬華區大理街20巷12號",
+      "coords": [
+        25.033901140575,
+        121.50218677777
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "萬華",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "萬華巷內的咖啡館，提供手作蛋糕、布丁與薄餅。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5ce0150f2756dd72be0d8d38-Tsubi-Coffee"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市萬華區富福里大理街20巷12號, 10852",
+      "geocodeScore": 100
+    },
+    {
+      "index": 124,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "骨力牛食堂",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "骨力牛食堂（艋舺店）",
+      "address": "台北市萬華區西園路二段140巷18號",
+      "coords": [
+        25.030672724839,
+        121.495738412019
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "萬華",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "以現沖鮮牛肉湯與鮮牛肉泡飯為主，也有麵飯與個人鍋物。",
+      "evidenceUrls": [
+        "https://footinder.com.tw/%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80/29613/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市萬華區和平里西園路二段140巷18號, 10859",
+      "geocodeScore": 100
+    },
+    {
+      "index": 125,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "家香味食堂",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "家香味食堂",
+      "address": "台北市萬華區長泰街7號",
+      "coords": [
+        25.0230313,
+        121.5013128
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/59b69a5923679c341a58ee86",
+      "area": "萬華",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "滷肉飯搭土魠魚羹、紅糟肉與滷味小菜，部分創意飯款限量供應。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/59b69a5923679c341a58ee86"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 126,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "涼粉伯",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "涼粉伯",
+      "address": "台北市萬華區貴陽街二段202號",
+      "coords": [
+        25.0400648,
+        121.500096
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/5953f1042756dd4ec6f450ff",
+      "area": "萬華",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "note": "手工地瓜涼粉搭麵茶粉，販售古早味甜點，售完提早收攤。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5953f1042756dd4ec6f450ff"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 127,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "梅笑糧行",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "梅笑糧行",
+      "address": "台北市萬華區西園路一段37號1樓",
+      "coords": [
+        25.04071,
+        121.50003
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "萬華",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.google.com/maps/search/?api=1&query=梅笑糧行%20台北市萬華區西園路一段37號"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 128,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "春桃手作甜點",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "春桃手作厚工甜品",
+      "address": "台北市萬華區永福街56號",
+      "coords": [
+        25.038590857311,
+        121.503136531219
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "萬華",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "note": "手作粉粿與麻糬甜品店，每日製作，售完為止。",
+      "evidenceUrls": [
+        "https://supertaste.tvbs.com.tw/infocard/27118"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市萬華區福音里永福街56號, 10849",
+      "geocodeScore": 100
+    },
+    {
+      "index": 129,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "章魚雞蛋糕",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "章魚雞蛋糕",
+      "address": "台北市萬華區峨眉街52號",
+      "coords": [
+        25.043802724706,
+        121.505398974524
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "萬華",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "note": "現點現烤章魚造型雞蛋糕，可選卡士達、巧克力或海苔肉鬆。",
+      "evidenceUrls": [
+        "https://www.gomaji.com/store/190107/pid/319372"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市萬華區西門里峨眉街52號, 10844",
+      "geocodeScore": 100
+    },
+    {
+      "index": 130,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Gauza Cafe安安咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "搜尋多指向板橋嘣啾×GAUZA，無法確認萬華安安咖啡，未套用同名店資料。"
+    },
+    {
+      "index": 131,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Hytta Kaffe",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "hytta kaffe 咖啡",
+      "address": "台北市大安區敦化南路二段331巷8號1樓",
+      "coords": [
+        25.022461812488,
+        121.549632121599
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "科技大樓／大安",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "手沖咖啡搭自製司康；店主不定期回挪威，出發前先查公告。",
+      "evidenceUrls": [
+        "https://wanderlog.com/place/details/13631904/hytta-kaffe-%E5%92%96%E5%95%A1%E4%B8%8D%E5%AE%9A%E6%9C%9F%E9%96%89%E5%BA%97%E5%9B%9E%E6%8C%AA%E5%A8%81%E8%AB%8B%E7%9C%8Binstagram%E5%85%AC%E5%91%8A%E6%88%96%E9%9B%BB%E8%A9%B1%E6%9F%A5%E8%A9%A2"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大安區虎嘯里敦化南路二段331巷8號, 10669",
+      "geocodeScore": 100
+    },
+    {
+      "index": 132,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "日常生活A Day Cafe",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "日常生活 A Day Cafe",
+      "address": "台北市大安區忠孝東路三段217巷8弄20之1號",
+      "coords": [
+        25.0436884,
+        121.54066909999999
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559db2c1c03a103ee86c9ce4",
+      "area": "東區／大安",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "住宅巷內的簡約咖啡廳，可搭磅蛋糕、鹹派與黑糖奶茶。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559db2c1c03a103ee86c9ce4-%E6%97%A5%E5%B8%B8%E7%94%9F%E6%B4%BB-a-day"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 133,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Belly Daily",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "Belly Daily",
+      "address": "台北市大安區新生南路三段19巷3號",
+      "coords": [
+        25.025044528313,
+        121.535393028304
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "科技大樓／大安",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5bc02946f524683ed7c65b16"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 134,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "OA studio & cafe",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "OA STUDIO & CAFE",
+      "address": "台北市大安區新生南路三段56巷11之2號",
+      "coords": [
+        25.020586536006,
+        121.533669705744
+      ],
+      "coordinateSource": "咖咖朋朋店家頁結構化座標：https://kakapengpeng.com/cafe/a999e4b4-4b66-4f5a-93c0-660b8ad3afe2",
+      "area": "台電大樓",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "台大周邊的咖啡甜點空間，提供內用與外帶。",
+      "evidenceUrls": [
+        "https://kakapengpeng.com/cafe/a999e4b4-4b66-4f5a-93c0-660b8ad3afe2"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 135,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "雙貓戲絲堂",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "雙貓戲絲堂",
+      "address": "台北市大安區大安路一段41號",
+      "coords": [
+        25.0436492,
+        121.5462802
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "忠孝復興",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://swdorder.com/vendor_page.php?vendor_id=24"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 136,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "豬跳舞小餐館",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "豬跳舞小餐館",
+      "address": "台北市大安區光復南路290巷48號",
+      "coords": [
+        25.0395031,
+        121.5557327
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "東區／大安",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://rankedfood.com/restaurant/豬跳舞小餐館/"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 137,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "True Way 司康研究所",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "Trueway 司康研究所&甜點取物所",
+      "address": "台北市大安區金山南路二段109號",
+      "coords": [
+        25.030642,
+        121.526842
+      ],
+      "coordinateSource": "Google 地圖店家頁面",
+      "area": "永康街／東門",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.walkerland.com.tw/subject/view/397808"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 138,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "烘豆河狸咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "烘豆河狸 Beaver Roastery",
+      "address": "台北市大安區和平東路一段104巷6號1樓",
+      "coords": [
+        25.02649920761,
+        121.524897041509
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "台電大樓",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "note": "自家烘焙咖啡店，販售不同焙度的精品咖啡豆，也可代磨。",
+      "evidenceUrls": [
+        "https://beaverroastery.com/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大安區古莊里和平東路一段104巷6號, 10643",
+      "geocodeScore": 100
+    },
+    {
+      "index": 139,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Ice Gyaru霜淇淋專門店",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "Ice Gyaru 霜淇淋專門店",
+      "address": "台北市大安區和平東路一段10之1號",
+      "coords": [
+        25.0267939,
+        121.5232557
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/6314eaac7cc7fc4fb5030314",
+      "area": "台電大樓",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "note": "燕麥奶霜淇淋與沖繩飯糰專門店，口味不定期更換。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/6314eaac7cc7fc4fb5030314-Ice-Gyaru-%E9%9C%9C%E6%B7%87%E6%B7%8B%E5%B0%88%E9%96%80%E5%BA%97"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 140,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Boven雜誌圖書館",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "Boven 雜誌圖書館",
+      "address": "台北市大安區復興南路一段107巷5弄18號B1",
+      "coords": [
+        25.0441952,
+        121.5451715
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "東區／大安",
+      "types": [
+        "圖書館",
+        "書店",
+        "咖啡",
+        "文創",
+        "Good Eye",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://portaly.cc/boven"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 141,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "小米酒咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "已收錄，保留",
+      "canonicalName": "小米酒咖啡館",
+      "address": "台北市大安區和平東路三段308巷37號1樓",
+      "coords": [
+        25.0192395,
+        121.5553353
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "東區／大安",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559dc378c03a103ee86ca75f"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；沒有重複新增。"
+    },
+    {
+      "index": 142,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "貳月咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "貳月咖啡",
+      "address": "台北市大安區青田街13之1號",
+      "coords": [
+        25.0269174,
+        121.5321274
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/559d2a79c03a103ee86c48d4",
+      "area": "永康街／東門",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "青田街的簡約咖啡館，可搭鹹派、雞蛋沙拉小貳堡與司康。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/559d2a79c03a103ee86c48d4-%E8%B2%B3%E6%9C%88%E5%92%96%E5%95%A1"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 143,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "國王の大肉排",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "國王の大肉排",
+      "address": "台北市大安區通化街2號",
+      "coords": [
+        25.032257030267,
+        121.554174945482
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "信義安和",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "提供肉排、義大利麵與燉飯，通化街上的平價餐館。",
+      "evidenceUrls": [
+        "https://grace-520.com/thekinghugeporkchops/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大安區通安里通化街2號, 10677",
+      "geocodeScore": 100
+    },
+    {
+      "index": 144,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "文昌街豆莢甜點",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "查到豆莢Teugiab及文昌街資料，但尚未交叉確認現址、店面與營業狀態。"
+    },
+    {
+      "index": 145,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "熊鶴麻糬",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "熊鶴麻糬村（師大門市）",
+      "address": "台北市大安區師大路126巷1之1號",
+      "coords": [
+        25.021652875013,
+        121.527867420357
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "台電大樓",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "note": "師大商圈的麻糬與大福專門店，供應多種口味外帶點心。",
+      "evidenceUrls": [
+        "https://www.ubereats.com/tw/store/%E7%86%8A%E9%B6%B4%E9%BA%BB%E7%B3%AC%E6%9D%91-%E5%B8%AB%E5%A4%A7%E9%96%80%E5%B8%82/_SZVRaO6WK2GZa_C-b2yfg?pl=JTdCJTIyYWRkcmVzcyUyMiUzQSUyMlRhbWFnYXdhJTIyJTJDJTIycmVmZXJlbmNlJTIyJTNBJTIyQ2hJSngtZzlyeFgwR0dBUi1wRlVKNmQtWnZZJTIyJTJDJTIycmVmZXJlbmNlVHlwZSUyMiUzQSUyMmdvb2dsZV9wbGFjZXMlMjIlMkMlMjJsYXRpdHVkZSUyMiUzQTM1LjYxMjUzMzIlMkMlMjJsb25naXR1ZGUlMjIlM0ExMzkuNjI2MDgzJTdE"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大安區古莊里師大路126巷1之1號, 10647",
+      "geocodeScore": 100
+    },
+    {
+      "index": 146,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "柒食貳食堂",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "柒食貳",
+      "address": "台北市大安區溫州街72號1樓",
+      "coords": [
+        25.019811664252,
+        121.532808636098
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "台電大樓",
+      "types": [
+        "美食",
+        "飲品",
+        "台派"
+      ],
+      "note": "溫州街的餐飲小店，提供茶飲、輕食與午晚餐。",
+      "evidenceUrls": [
+        "https://www.chickpt.com.tw/company/Ma60dbnlR17A"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大安區大學里溫州街72號, 10660",
+      "geocodeScore": 100
+    },
+    {
+      "index": 147,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "泰順食堂",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "泰順食堂",
+      "address": "台北市大安區泰順街38之4號",
+      "coords": [
+        25.0244455,
+        121.5313082
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/6ad17c82644d5a2fdc5cc343",
+      "area": "台電大樓",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "師大商圈的日式食堂，提供午晚餐。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/6ad17c82644d5a2fdc5cc343"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 148,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "古早茶坊",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "古早茶坊",
+      "address": "台北市大安區龍泉街40號",
+      "coords": [
+        25.024361,
+        121.529372
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "台電大樓",
+      "types": [
+        "飲品",
+        "Good Eye",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://funpass.travel.taipei/store/info/5Vj2"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 149,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "木日山咖啡",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "木日山咖啡",
+      "address": "台北市文山區興隆路二段154巷12號1樓",
+      "coords": [
+        25.000938887243,
+        121.551359715663
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "文山",
+      "types": [
+        "咖啡",
+        "台派"
+      ],
+      "note": "興隆路住宅巷內的咖啡小店，營業安排以店家公告為準。",
+      "evidenceUrls": [
+        "https://www.findglocal.com/TW/Taipei/108153981071837/木日山"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市文山區興安里興隆路二段154巷12號, 11689",
+      "geocodeScore": 100
+    },
+    {
+      "index": 150,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "生活在他方",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "生活在他方（夜貓店）",
+      "address": "台北市文山區指南路三段40巷8之5號",
+      "coords": [
+        24.9709294,
+        121.5934235
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/5eb56b1f2756dd0ba876909f",
+      "area": "文山",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "貓空的繪本咖啡館，供應甜點與麵食，室內外座位可看山景。",
+      "evidenceUrls": [
+        "https://supertaste.tvbs.com.tw/infocard/31706"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 151,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "如意甜品",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "如意甜品",
+      "address": "台北市文山區景美街155號",
+      "coords": [
+        24.989258830896,
+        121.541612903374
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "文山",
+      "types": [
+        "甜點",
+        "台派"
+      ],
+      "note": "景美夜市甜品店，供應冰品與手工配料，鄰近雙管四神湯。",
+      "evidenceUrls": [
+        "https://iriseating.com/luyisweet/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市文山區景行里景美街155號, 11669",
+      "geocodeScore": 100
+    },
+    {
+      "index": 152,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "Book Bar",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "Book Bar",
+      "address": "台北市文山區羅斯福路五段269巷30號",
+      "coords": [
+        25.0013447,
+        121.540868
+      ],
+      "coordinateSource": "既有店家座標（地址交叉核對後保留）",
+      "area": "文山",
+      "types": [
+        "書店",
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://www.queermargins.tw/event-minimizing-marriage"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 153,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "21號萬隆漫畫",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "21號萬隆漫畫店",
+      "address": "台北市文山區羅斯福路五段218巷21號1樓",
+      "coords": [
+        25.00202384079,
+        121.537702745543
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "文山",
+      "types": [
+        "書店",
+        "文創",
+        "台派"
+      ],
+      "note": "萬隆站附近的漫畫租書店，提供紙本漫畫租閱。",
+      "evidenceUrls": [
+        "https://team-taiwan.app/store/21%E8%99%9F%E8%90%AC%E9%9A%86%E6%BC%AB%E7%95%AB%E5%BA%97-1851/"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市文山區萬隆里羅斯福路五段218巷21號, 11678",
+      "geocodeScore": 100
+    },
+    {
+      "index": 154,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "河童家かっぱや",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "河童家 かっぱや",
+      "address": "台北市文山區萬隆街19巷1號",
+      "coords": [
+        25.0001435,
+        121.5383289
+      ],
+      "coordinateSource": "愛食記店家頁：https://ifoodie.tw/restaurant/64537a7201ba334df9b2557b",
+      "area": "文山",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "河童主題咖啡廳，供應季節戚風蛋糕、焦糖布丁與咖哩飯。",
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/64537a7201ba334df9b2557b-%E6%B2%B3%E7%AB%A5%E5%AE%B6-"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。"
+    },
+    {
+      "index": 155,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "鴻記蔥油餅",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "景中街9號與10號資料並存，未能確認實際攤位及可靠座標。"
+    },
+    {
+      "index": 156,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "柔兒手工水餃",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "未收錄",
+      "reason": "地址僅為景文街17號後方，缺可核實的攤位入口與座標。"
+    },
+    {
+      "index": 157,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "帝騰鞋店",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "帝騰鞋店",
+      "address": "台北市文山區景美街67號",
+      "coords": [
+        24.990878046952,
+        121.541852709624
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "文山",
+      "types": [
+        "台派"
+      ],
+      "note": "景美商圈鞋品店，提供門市鞋款選購。",
+      "evidenceUrls": [
+        "https://www.twinfoo.com/post/42339.html"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市文山區景行里景美街67號, 11669",
+      "geocodeScore": 100
+    },
+    {
+      "index": 158,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "阿枝米粉湯",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "補強既有",
+      "canonicalName": "阿枝米粉湯",
+      "address": "台北市文山區景美街113號",
+      "coords": [
+        24.9899947,
+        121.5413213
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "文山",
+      "types": [
+        "美食",
+        "早餐",
+        "台派"
+      ],
+      "evidenceUrls": [
+        "https://ifoodie.tw/restaurant/5a301a722756dd68d8793267-%E9%98%BF%E6%9E%9D%E7%B1%B3%E7%B2%89%E6%B9%AF"
+      ],
+      "statusEvidence": "公開店家／平台資訊可查；非電話或現場查訪。",
+      "reason": "保留原介紹、原地址及座標；補上指定分類或具體餐點。"
+    },
+    {
+      "index": 159,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "九月茶餐廳",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "九月茶餐廳",
+      "address": "台北市大同區承德路二段213號",
+      "coords": [
+        25.059782529743,
+        121.518429732657
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大橋頭／大同",
+      "types": [
+        "美食",
+        "台派"
+      ],
+      "note": "港式茶餐廳，可點滑蛋叉燒飯、星洲炒米粉與港式奶茶。",
+      "evidenceUrls": [
+        "https://news.ustv.com.tw/food/shop/11602"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區雙連里承德路二段213號, 10364",
+      "geocodeScore": 100
+    },
+    {
+      "index": 160,
+      "imageGroup": "台派店家（黑底）",
+      "inputName": "司康中毒",
+      "requestedTypes": [
+        "台派"
+      ],
+      "checkedAt": "2026-12-08",
+      "action": "新增",
+      "canonicalName": "Sconeholic 司康中毒",
+      "address": "台北市大同區太原路97巷8號",
+      "coords": [
+        25.052124403907,
+        121.516141053995
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "area": "大橋頭／大同",
+      "types": [
+        "咖啡",
+        "甜點",
+        "台派"
+      ],
+      "note": "老宅司康店，可試原味搭凝脂奶油果醬，口味隨季節調整。",
+      "evidenceUrls": [
+        "https://www.ptt.cc/bbs/Food/M.1781445849.A.207.html"
+      ],
+      "statusEvidence": "公開店家／平台列有營業、訂購或服務資訊；非電話或現場查訪。",
+      "geocodeMatchedAddress": "台北市大同區建泰里太原路97巷8號, 10356",
+      "geocodeScore": 100
+    }
+  ],
+  "existingChanges": [
+    {
+      "before": {
+        "name": "木西製甜所 Moosi",
+        "type": [
+          "甜點",
+          "台派"
+        ],
+        "note": "中研院附近的手工豆花甜湯店，鹽滷豆花、嫩仙草和黑糖粉粿每天現煮，夏天吃三料剉冰、冬天有燒仙草；賣完會提早打烊。",
+        "address": "台北市南港區舊莊街一段3巷36號1樓",
+        "coords": [
+          25.0426047,
+          121.6186268
+        ],
+        "area": "南港",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E8%A5%BF%E8%A3%BD%E7%94%9C%E6%89%80%20Moosi%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E8%88%8A%E8%8E%8A%E8%A1%97%E4%B8%80%E6%AE%B53%E5%B7%B736%E8%99%9F1%E6%A8%93",
+        "coordinateSource": "Google 地圖店家頁面"
+      },
+      "after": {
+        "name": "木西製甜所 Moosi",
+        "type": [
+          "甜點",
+          "台派",
+          "美食"
+        ],
+        "note": "中研院附近的手工豆花甜湯店，鹽滷豆花、嫩仙草和黑糖粉粿每天現煮，夏天吃三料剉冰、冬天有燒仙草；賣完會提早打烊。",
+        "address": "台北市南港區舊莊街一段3巷36號1樓",
+        "coords": [
+          25.0426047,
+          121.6186268
+        ],
+        "area": "南港",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E8%A5%BF%E8%A3%BD%E7%94%9C%E6%89%80%20Moosi%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E8%88%8A%E8%8E%8A%E8%A1%97%E4%B8%80%E6%AE%B53%E5%B7%B736%E8%99%9F1%E6%A8%93",
+        "coordinateSource": "Google 地圖店家頁面"
+      }
+    },
+    {
+      "before": {
+        "name": "兩點車輪餅",
+        "type": [
+          "飲品",
+          "甜點",
+          "台派"
+        ],
+        "note": "內湖路上的手作茶飲與車輪餅小店，適合買個點心當下午茶。",
+        "address": "台北市內湖區內湖路一段425號",
+        "coords": [
+          25.081447,
+          121.571565
+        ],
+        "area": "內湖",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%A9%E9%BB%9E%E8%BB%8A%E8%BC%AA%E9%A4%85%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5425%E8%99%9F",
+        "coordinateSource": "Google 地圖店家頁面"
+      },
+      "after": {
+        "name": "兩點車輪餅",
+        "type": [
+          "飲品",
+          "甜點",
+          "台派"
+        ],
+        "note": "內湖路上的手作茶飲與車輪餅小店，適合買個點心當下午茶。可選珍珠奶油或地瓜口味。",
+        "address": "台北市內湖區內湖路一段425號",
+        "coords": [
+          25.081447,
+          121.571565
+        ],
+        "area": "內湖",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%A9%E9%BB%9E%E8%BB%8A%E8%BC%AA%E9%A4%85%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5425%E8%99%9F",
+        "coordinateSource": "Google 地圖店家頁面"
+      }
+    },
+    {
+      "before": {
+        "name": "Hui Fu Teas 薈福村茶",
+        "area": "南港",
+        "type": [
+          "飲品",
+          "美食"
+        ],
+        "note": "茶與甜點可搭配音樂慢慢品嚐，店內也有茶道具與禮盒。獲 500碗 2026 1 碗，推薦手炒慢燉蕃茄肉醬美人麵。",
+        "address": "台北市南港區忠孝東路七段99號之E108",
+        "coords": [
+          25.0514899,
+          121.6001491
+        ],
+        "mapUrl": "https://www.google.com.tw/maps/place/Hui+Fu+Teas+%E8%96%88%E7%A6%8F%E6%9D%91%E8%8C%B6/@25.040289,119.2681282,8z/data=!4m10!1m3!11m2!2sMjNcEJTHQ7GgWsWN0alYGQ!3e3!3m5!1s0x3442ab5c60a0c093:0xc5022bdf0d0f5c04!8m2!3d25.0514899!4d121.6001491!16s%2Fg%2F11ss52bz8_"
+      },
+      "after": {
+        "name": "Hui Fu Teas 薈福村茶",
+        "area": "南港",
+        "type": [
+          "飲品",
+          "美食",
+          "台派"
+        ],
+        "note": "茶與甜點可搭配音樂慢慢品嚐，店內也有茶道具與禮盒。獲 500碗 2026 1 碗，推薦手炒慢燉蕃茄肉醬美人麵。",
+        "address": "台北市南港區忠孝東路七段99號之E108",
+        "coords": [
+          25.0514899,
+          121.6001491
+        ],
+        "mapUrl": "https://www.google.com.tw/maps/place/Hui+Fu+Teas+%E8%96%88%E7%A6%8F%E6%9D%91%E8%8C%B6/@25.040289,119.2681282,8z/data=!4m10!1m3!11m2!2sMjNcEJTHQ7GgWsWN0alYGQ!3e3!3m5!1s0x3442ab5c60a0c093:0xc5022bdf0d0f5c04!8m2!3d25.0514899!4d121.6001491!16s%2Fg%2F11ss52bz8_",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    },
+    {
+      "before": {
+        "name": "Woolloomooloo",
+        "area": "信義",
+        "type": [
+          "美食",
+          "Good Eye"
+        ],
+        "note": "澳洲風格餐食與咖啡，白天到夜晚都適合聚餐。店名取自雪梨的漁港，也有澳洲啤酒。",
+        "address": "台北市信義區信義路四段379號",
+        "coords": [
+          25.033255,
+          121.558137
+        ],
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Woolloomooloo%20%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5379%E8%99%9F%20%E5%8F%B0%E5%8C%97",
+        "guideUrl": "https://taipei.goodeye.guide/#3K1"
+      },
+      "after": {
+        "name": "Woolloomooloo",
+        "area": "信義",
+        "type": [
+          "美食",
+          "Good Eye",
+          "台派"
+        ],
+        "note": "澳洲風格餐食與咖啡，白天到夜晚都適合聚餐。店名取自雪梨的漁港，也有澳洲啤酒。",
+        "address": "台北市信義區信義路四段379號",
+        "coords": [
+          25.033255,
+          121.558137
+        ],
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Woolloomooloo%20%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5379%E8%99%9F%20%E5%8F%B0%E5%8C%97",
+        "guideUrl": "https://taipei.goodeye.guide/#3K1",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    },
+    {
+      "before": {
+        "name": "旅徒咖啡",
+        "area": "中山／松江南京",
+        "type": [
+          "咖啡",
+          "台派",
+          "甜點"
+        ],
+        "note": "公寓式咖啡空間，飲品可選烘茶拿鐵。",
+        "address": "台北市中山區長春路146-1號2樓",
+        "coords": [
+          25.0547169,
+          121.5317199
+        ],
+        "mapUrl": "https://www.google.com.tw/maps/place/%E6%97%85%E5%BE%92%E5%92%96%E5%95%A1/@25.040289,119.2681282,8z/data=!3m1!5s0x3442a960ae6dfff5:0xfeb0725ab7fb7826!4m10!1m3!11m2!2sMjNcEJTHQ7GgWsWN0alYGQ!3e3!3m5!1s0x3442a9a40ded4d2b:0xa6a5434e4bc125ff!8m2!3d25.0547169!4d121.5317199!16s%2Fg%2F11f66r9z5r"
+      },
+      "after": {
+        "name": "旅徒咖啡",
+        "area": "中山／松江南京",
+        "type": [
+          "咖啡",
+          "台派",
+          "甜點"
+        ],
+        "note": "公寓式咖啡空間，飲品可選烘茶拿鐵。可搭原味或焙茶芝麻提拉米蘇。",
+        "address": "台北市中山區長春路146-1號2樓",
+        "coords": [
+          25.0547169,
+          121.5317199
+        ],
+        "mapUrl": "https://www.google.com.tw/maps/place/%E6%97%85%E5%BE%92%E5%92%96%E5%95%A1/@25.040289,119.2681282,8z/data=!3m1!5s0x3442a960ae6dfff5:0xfeb0725ab7fb7826!4m10!1m3!11m2!2sMjNcEJTHQ7GgWsWN0alYGQ!3e3!3m5!1s0x3442a9a40ded4d2b:0xa6a5434e4bc125ff!8m2!3d25.0547169!4d121.5317199!16s%2Fg%2F11f66r9z5r"
+      }
+    },
+    {
+      "before": {
+        "name": "黑露咖啡館 OLO Coffee Roasters",
+        "area": "中山／赤峰街",
+        "type": [
+          "咖啡",
+          "台派",
+          "甜點"
+        ],
+        "note": "中山站附近的自家烘焙咖啡館，可挑選咖啡搭配甜點。",
+        "coords": [
+          25.050803,
+          121.520048
+        ],
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BB%91%E9%9C%B2%E5%92%96%E5%95%A1%E9%A4%A8%20OLO%20Coffee%20Roasters%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF18%E5%B7%B726%E4%B9%8B2%E8%99%9F",
+        "address": "台北市大同區南京西路18巷26之2號",
+        "taiwanSourceUrl": "https://www.threads.com/@kate_littleworld/post/DOAKXPtiS7I"
+      },
+      "after": {
+        "name": "黑露咖啡館 OLO Coffee Roasters",
+        "area": "中山／赤峰街",
+        "type": [
+          "咖啡",
+          "台派",
+          "甜點"
+        ],
+        "note": "中山站附近的自家烘焙咖啡館，可挑選咖啡搭配甜點。可搭胡蘿蔔磅蛋糕。",
+        "coords": [
+          25.050803,
+          121.520048
+        ],
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%BB%91%E9%9C%B2%E5%92%96%E5%95%A1%E9%A4%A8%20OLO%20Coffee%20Roasters%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF18%E5%B7%B726%E4%B9%8B2%E8%99%9F",
+        "address": "台北市大同區南京西路18巷26之2號",
+        "taiwanSourceUrl": "https://www.threads.com/@kate_littleworld/post/DOAKXPtiS7I"
+      }
+    },
+    {
+      "before": {
+        "name": "阿川蚵仔麵線",
+        "type": [
+          "美食",
+          "早餐"
+        ],
+        "note": "位在民生西路的麵線小吃，獲 500碗 2025 1 碗，推薦大腸麵線、蚵仔湯。",
+        "address": "台北市大同區民生西路198-17號",
+        "coords": [
+          25.0569791,
+          121.5162818
+        ],
+        "area": "大稻埕",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E5%B7%9D%E8%9A%B5%E4%BB%94%E9%BA%B5%E7%B7%9A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF198-17%E8%99%9F",
+        "coordinateSource": "Google 地圖店家頁面"
+      },
+      "after": {
+        "name": "阿川蚵仔麵線",
+        "type": [
+          "美食",
+          "早餐",
+          "台派"
+        ],
+        "note": "位在民生西路的麵線小吃，獲 500碗 2025 1 碗，推薦大腸麵線、蚵仔湯。",
+        "address": "台北市大同區民生西路198-17號",
+        "coords": [
+          25.0569791,
+          121.5162818
+        ],
+        "area": "大稻埕",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E5%B7%9D%E8%9A%B5%E4%BB%94%E9%BA%B5%E7%B7%9A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF198-17%E8%99%9F",
+        "coordinateSource": "Google 地圖店家頁面",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    },
+    {
+      "before": {
+        "name": "左轉有書",
+        "area": "華山／忠孝新生",
+        "type": [
+          "書店",
+          "咖啡",
+          "文創"
+        ],
+        "note": "以社會議題選書與講座為主，店內也提供咖啡。",
+        "address": "台北市中正區鎮江街3-1號",
+        "coords": [
+          25.0444475,
+          121.5216671
+        ],
+        "mapUrl": "https://www.google.com/maps?cid=5663627179623621051"
+      },
+      "after": {
+        "name": "左轉有書",
+        "area": "華山／忠孝新生",
+        "type": [
+          "書店",
+          "咖啡",
+          "文創",
+          "台派"
+        ],
+        "note": "以社會議題選書與講座為主，店內也提供咖啡。",
+        "address": "台北市中正區鎮江街3-1號",
+        "coords": [
+          25.0444475,
+          121.5216671
+        ],
+        "mapUrl": "https://www.google.com/maps?cid=5663627179623621051",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    },
+    {
+      "before": {
+        "name": "豬跳舞小餐館",
+        "area": "東區／大安",
+        "type": [
+          "美食"
+        ],
+        "note": "可點義大利麵、燉飯或雙人套餐，餐館空間小巧。",
+        "address": "台北市大安區光復南路290巷48號",
+        "coords": [
+          25.0395031,
+          121.5557327
+        ],
+        "mapUrl": "https://www.google.com.tw/maps/place/%E8%B1%AC%E8%B7%B3%E8%88%9E%E5%B0%8F%E9%A4%90%E9%A4%A8/@25.040289,119.2681282,8z/data=!4m10!1m3!11m2!2sMjNcEJTHQ7GgWsWN0alYGQ!3e3!3m5!1s0x3442abc623acff89:0xa46a7068b0d013f3!8m2!3d25.0395031!4d121.5557327!16s%2Fg%2F1wk7nkw5"
+      },
+      "after": {
+        "name": "豬跳舞小餐館",
+        "area": "東區／大安",
+        "type": [
+          "美食",
+          "台派"
+        ],
+        "note": "可點義大利麵、燉飯或雙人套餐，餐館空間小巧。",
+        "address": "台北市大安區光復南路290巷48號",
+        "coords": [
+          25.0395031,
+          121.5557327
+        ],
+        "mapUrl": "https://www.google.com.tw/maps/place/%E8%B1%AC%E8%B7%B3%E8%88%9E%E5%B0%8F%E9%A4%90%E9%A4%A8/@25.040289,119.2681282,8z/data=!4m10!1m3!11m2!2sMjNcEJTHQ7GgWsWN0alYGQ!3e3!3m5!1s0x3442abc623acff89:0xa46a7068b0d013f3!8m2!3d25.0395031!4d121.5557327!16s%2Fg%2F1wk7nkw5",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    },
+    {
+      "before": {
+        "name": "Boven 雜誌圖書館",
+        "area": "東區／大安",
+        "type": [
+          "圖書館",
+          "書店",
+          "咖啡",
+          "文創",
+          "Good Eye"
+        ],
+        "note": "以設計與生活風格雜誌為主的閱讀空間；入場收費與使用時段先查館方公告。",
+        "address": "台北市大安區復興南路一段107巷5弄18號B1",
+        "coords": [
+          25.0441952,
+          121.5451715
+        ],
+        "mapUrl": "https://www.google.com/maps?cid=8977420646071238953",
+        "guideUrl": "https://taipei.goodeye.guide/#1B1",
+        "officialUrl": "https://portaly.cc/boven"
+      },
+      "after": {
+        "name": "Boven 雜誌圖書館",
+        "area": "東區／大安",
+        "type": [
+          "圖書館",
+          "書店",
+          "咖啡",
+          "文創",
+          "Good Eye",
+          "台派"
+        ],
+        "note": "以設計與生活風格雜誌為主的閱讀空間；入場收費與使用時段先查館方公告。",
+        "address": "台北市大安區復興南路一段107巷5弄18號B1",
+        "coords": [
+          25.0441952,
+          121.5451715
+        ],
+        "mapUrl": "https://www.google.com/maps?cid=8977420646071238953",
+        "guideUrl": "https://taipei.goodeye.guide/#1B1",
+        "officialUrl": "https://portaly.cc/boven",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    },
+    {
+      "before": {
+        "name": "古早茶坊",
+        "area": "台電大樓",
+        "type": [
+          "飲品",
+          "Good Eye"
+        ],
+        "note": "冬瓜茶、酸梅湯與仙草茶，適合散步時外帶。",
+        "address": "台北市大安區龍泉街40號",
+        "coords": [
+          25.024361,
+          121.529372
+        ],
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%A4%E6%97%A9%E8%8C%B6%E5%9D%8A%20%E9%BE%8D%E6%B3%89%E8%A1%9740%E8%99%9F%20%E5%8F%B0%E5%8C%97",
+        "guideUrl": "https://taipei.goodeye.guide/#3N6"
+      },
+      "after": {
+        "name": "古早茶坊",
+        "area": "台電大樓",
+        "type": [
+          "飲品",
+          "Good Eye",
+          "台派"
+        ],
+        "note": "冬瓜茶、酸梅湯與仙草茶，適合散步時外帶。",
+        "address": "台北市大安區龍泉街40號",
+        "coords": [
+          25.024361,
+          121.529372
+        ],
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%A4%E6%97%A9%E8%8C%B6%E5%9D%8A%20%E9%BE%8D%E6%B3%89%E8%A1%9740%E8%99%9F%20%E5%8F%B0%E5%8C%97",
+        "guideUrl": "https://taipei.goodeye.guide/#3N6",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    },
+    {
+      "before": {
+        "name": "Book Bar",
+        "area": "文山",
+        "type": [
+          "書店",
+          "咖啡",
+          "甜點"
+        ],
+        "note": "住宅巷弄裡的二手書店，供應咖啡與冰淇淋；營業日較少，先查開店公告。",
+        "address": "台北市文山區羅斯福路五段269巷30號",
+        "coords": [
+          25.0013447,
+          121.540868
+        ],
+        "mapUrl": "https://www.google.com/maps?cid=13223364082725633300"
+      },
+      "after": {
+        "name": "Book Bar",
+        "area": "文山",
+        "type": [
+          "書店",
+          "咖啡",
+          "甜點",
+          "台派"
+        ],
+        "note": "住宅巷弄裡的二手書店，供應咖啡與冰淇淋；營業日較少，先查開店公告。",
+        "address": "台北市文山區羅斯福路五段269巷30號",
+        "coords": [
+          25.0013447,
+          121.540868
+        ],
+        "mapUrl": "https://www.google.com/maps?cid=13223364082725633300",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    },
+    {
+      "before": {
+        "name": "阿枝米粉湯",
+        "type": [
+          "美食",
+          "早餐"
+        ],
+        "note": "台式小吃，獲 500碗 2026 1 碗，推薦米粉湯、雞捲、紅燒肉。",
+        "address": "台北市文山區景美街113號",
+        "coords": [
+          24.9899947,
+          121.5413213
+        ],
+        "area": "文山",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%9E%9D%E7%B1%B3%E7%B2%89%E6%B9%AF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E7%BE%8E%E8%A1%97113%E8%99%9F",
+        "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）"
+      },
+      "after": {
+        "name": "阿枝米粉湯",
+        "type": [
+          "美食",
+          "早餐",
+          "台派"
+        ],
+        "note": "台式小吃，獲 500碗 2026 1 碗，推薦米粉湯、雞捲、紅燒肉。",
+        "address": "台北市文山區景美街113號",
+        "coords": [
+          24.9899947,
+          121.5413213
+        ],
+        "area": "文山",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%9E%9D%E7%B1%B3%E7%B2%89%E6%B9%AF%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%99%AF%E7%BE%8E%E8%A1%97113%E8%99%9F",
+        "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+        "taiwanSourceNote": "使用者提供的黑底 Threads 店家名單截圖；依使用者要求標記「台派」，非店家自行聲明。"
+      }
+    }
+  ]
+}

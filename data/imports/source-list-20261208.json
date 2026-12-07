@@ -1,0 +1,1450 @@
+{
+  "date": "2026-12-08",
+  "whiteImage": "2AFD1F97-DFCB-4BB1-AD11-B999D6A62A9C.jpeg",
+  "blackImages": [
+    "F0460B96-530B-4040-9F36-2A5A77285AA5.jpeg",
+    "0D8918F8-D269-48BB-9873-99742AA96B42.jpeg"
+  ],
+  "mentions": [
+    {
+      "index": 1,
+      "name": "板前屋炭烤鰻魚飯",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "南港傳統大腸圈",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "老眷村煎餅",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 4,
+      "name": "木西製甜所",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 5,
+      "name": "老眷村的蘿蔔絲餅",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 6,
+      "name": "成德市場外面的小蒸餃攤",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 7,
+      "name": "欣丼食堂",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 8,
+      "name": "紳士漢堡",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 9,
+      "name": "同德路上後山埤捷運站對面的金仙滷肉飯",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 10,
+      "name": "闞記涼麵",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 11,
+      "name": "阿來甜不辣",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 12,
+      "name": "林記麻醬麵",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 13,
+      "name": "永吉涼麵",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 14,
+      "name": "珍好鍋貼",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 15,
+      "name": "細川涼麵",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 16,
+      "name": "南港炒牛肉",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 17,
+      "name": "食讚麵店",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 18,
+      "name": "阿春鵝肉",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 19,
+      "name": "木西豆花",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 20,
+      "name": "春來麵線",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 21,
+      "name": "碗粿",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 22,
+      "name": "老張碳烤燒餅店",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 23,
+      "name": "給冷鴿手作甜點",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 24,
+      "name": "陶膳日式料理",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 25,
+      "name": "正宗泰式料理",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 26,
+      "name": "邱家麵線臭豆腐",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 27,
+      "name": "無招牌麵攤",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 28,
+      "name": "工地鹹水雞",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 29,
+      "name": "卵食力蛋餅",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 30,
+      "name": "劉家麵線",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 31,
+      "name": "成德市場裡的海鮮麵",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 32,
+      "name": "無名牛排",
+      "imageGroup": "white",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "美食"
+      ]
+    },
+    {
+      "index": 33,
+      "name": "Mo’s Kitchen",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 34,
+      "name": "二花早餐店",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 35,
+      "name": "北投甜甜圈",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 36,
+      "name": "轉角小市場",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 37,
+      "name": "張媽媽素食",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 38,
+      "name": "泉源咖啡",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 39,
+      "name": "金李朴韓式料理",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 40,
+      "name": "阿村雞商",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 41,
+      "name": "上清料理",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 42,
+      "name": "蒙滷食堂",
+      "imageGroup": "black",
+      "districtInImage": "北投",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 43,
+      "name": "Doors 門片咖啡",
+      "imageGroup": "black",
+      "districtInImage": "士林",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 44,
+      "name": "醬子義大利麵",
+      "imageGroup": "black",
+      "districtInImage": "士林",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 45,
+      "name": "Parasite Coffee",
+      "imageGroup": "black",
+      "districtInImage": "士林",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 46,
+      "name": "MoreCafe",
+      "imageGroup": "black",
+      "districtInImage": "士林",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 47,
+      "name": "Cafe 43",
+      "imageGroup": "black",
+      "districtInImage": "士林",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 48,
+      "name": "懷念有機豆花",
+      "imageGroup": "black",
+      "districtInImage": "士林",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 49,
+      "name": "老街切仔麵",
+      "imageGroup": "black",
+      "districtInImage": "士林",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 50,
+      "name": "鴨香飽",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 51,
+      "name": "青三代雞肉",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 52,
+      "name": "八九十手作",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 53,
+      "name": "家辣",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 54,
+      "name": "懶的鳥小姐",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 55,
+      "name": "阿財香菇肉羹",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 56,
+      "name": "素配灶咖",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 57,
+      "name": "阿龐師手撥法養生館",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 58,
+      "name": "布夏拉提咖啡",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 59,
+      "name": "Tierra Casa西餐廳",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 60,
+      "name": "Shu Cafe",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 61,
+      "name": "兩點車輪餅",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 62,
+      "name": "Timama Kitchen",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 63,
+      "name": "自家屋咖啡焙煎所",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 64,
+      "name": "Chill Cafe",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 65,
+      "name": "安德威洋酒",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 66,
+      "name": "陽光廚房",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 67,
+      "name": "王記甘草芭樂",
+      "imageGroup": "black",
+      "districtInImage": "內湖",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 68,
+      "name": "木西製甜所",
+      "imageGroup": "black",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 69,
+      "name": "書與咖啡&amp喵甜圈",
+      "imageGroup": "black",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 70,
+      "name": "陋巷咖啡",
+      "imageGroup": "black",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 71,
+      "name": "薈福村茶",
+      "imageGroup": "black",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 72,
+      "name": "RayNina Florist",
+      "imageGroup": "black",
+      "districtInImage": "南港",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 73,
+      "name": "CUP咖啡",
+      "imageGroup": "black",
+      "districtInImage": "松山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 74,
+      "name": "賽沃克咖啡",
+      "imageGroup": "black",
+      "districtInImage": "松山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 75,
+      "name": "茶焰手搖飲",
+      "imageGroup": "black",
+      "districtInImage": "松山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 76,
+      "name": "巧巧帶著走",
+      "imageGroup": "black",
+      "districtInImage": "松山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 77,
+      "name": "美好文具店",
+      "imageGroup": "black",
+      "districtInImage": "松山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 78,
+      "name": "阿草赤肉羹",
+      "imageGroup": "black",
+      "districtInImage": "松山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 79,
+      "name": "洪金寶臭豆腐",
+      "imageGroup": "black",
+      "districtInImage": "松山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 80,
+      "name": "阿成鵝肉",
+      "imageGroup": "black",
+      "districtInImage": "松山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 81,
+      "name": "Peg配個咖啡",
+      "imageGroup": "black",
+      "districtInImage": "信義",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 82,
+      "name": "徐家傳統豆花",
+      "imageGroup": "black",
+      "districtInImage": "信義",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 83,
+      "name": "本然生活",
+      "imageGroup": "black",
+      "districtInImage": "信義",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 84,
+      "name": "駱師傅手工冰淇淋",
+      "imageGroup": "black",
+      "districtInImage": "信義",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 85,
+      "name": "OH Snow網美旗艦店",
+      "imageGroup": "black",
+      "districtInImage": "信義",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 86,
+      "name": "Woolloomooloo",
+      "imageGroup": "black",
+      "districtInImage": "信義",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 87,
+      "name": "嬉皮麵包",
+      "imageGroup": "black",
+      "districtInImage": "信義",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 88,
+      "name": "又一村水餃",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 89,
+      "name": "好人好事",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 90,
+      "name": "好土Home To",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 91,
+      "name": "麗芳老樓",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 92,
+      "name": "八八珈琲店",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 93,
+      "name": "德惠珍味雞",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 94,
+      "name": "Good Chill Hair",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 95,
+      "name": "旅徒咖啡",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 96,
+      "name": "二會咖啡",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 97,
+      "name": "佳佳牛排",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 98,
+      "name": "吉時美髮",
+      "imageGroup": "black",
+      "districtInImage": "中山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 99,
+      "name": "慢工快活咖啡",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 100,
+      "name": "瞳咖啡",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 101,
+      "name": "爐鍋咖啡",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 102,
+      "name": "ichijiku咖啡無花果",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 103,
+      "name": "黑露咖啡館",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 104,
+      "name": "萬福號",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 105,
+      "name": "赤埕養生湯品",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 106,
+      "name": "菸花",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 107,
+      "name": "笑貓咖哩",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 108,
+      "name": "吃咖",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 109,
+      "name": "珈飛咖啡小賣所",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 110,
+      "name": "阿川蚵仔麵線",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 111,
+      "name": "瑞益手藝公司",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 112,
+      "name": "PuffMomo餅乾泡芙",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 113,
+      "name": "物豐餐飲專業",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 114,
+      "name": "極度剪髮",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 115,
+      "name": "A.B.D coffee & life",
+      "imageGroup": "black",
+      "districtInImage": "中正",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 116,
+      "name": "蘭鄉排骨飯",
+      "imageGroup": "black",
+      "districtInImage": "中正",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 117,
+      "name": "左轉有書",
+      "imageGroup": "black",
+      "districtInImage": "中正",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 118,
+      "name": "這島深夜咖啡甜點",
+      "imageGroup": "black",
+      "districtInImage": "中正",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 119,
+      "name": "喫茶銀河",
+      "imageGroup": "black",
+      "districtInImage": "中正",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 120,
+      "name": "尖蚪咖啡",
+      "imageGroup": "black",
+      "districtInImage": "中正",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 121,
+      "name": "有隻貓咖啡",
+      "imageGroup": "black",
+      "districtInImage": "中正",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 122,
+      "name": "奧創髮型印象店",
+      "imageGroup": "black",
+      "districtInImage": "中正",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 123,
+      "name": "厝邊",
+      "imageGroup": "black",
+      "districtInImage": "萬華",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 124,
+      "name": "骨力牛食堂",
+      "imageGroup": "black",
+      "districtInImage": "萬華",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 125,
+      "name": "家香味食堂",
+      "imageGroup": "black",
+      "districtInImage": "萬華",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 126,
+      "name": "涼粉伯",
+      "imageGroup": "black",
+      "districtInImage": "萬華",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 127,
+      "name": "梅笑糧行",
+      "imageGroup": "black",
+      "districtInImage": "萬華",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 128,
+      "name": "春桃手作甜點",
+      "imageGroup": "black",
+      "districtInImage": "萬華",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 129,
+      "name": "章魚雞蛋糕",
+      "imageGroup": "black",
+      "districtInImage": "萬華",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 130,
+      "name": "Gauza Cafe安安咖啡",
+      "imageGroup": "black",
+      "districtInImage": "萬華",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 131,
+      "name": "Hytta Kaffe",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 132,
+      "name": "日常生活A Day Cafe",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 133,
+      "name": "Belly Daily",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 134,
+      "name": "OA studio & cafe",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 135,
+      "name": "雙貓戲絲堂",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 136,
+      "name": "豬跳舞小餐館",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 137,
+      "name": "True Way 司康研究所",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 138,
+      "name": "烘豆河狸咖啡",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 139,
+      "name": "Ice Gyaru霜淇淋專門店",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 140,
+      "name": "Boven雜誌圖書館",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 141,
+      "name": "小米酒咖啡",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 142,
+      "name": "貳月咖啡",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 143,
+      "name": "國王の大肉排",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 144,
+      "name": "文昌街豆莢甜點",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 145,
+      "name": "熊鶴麻糬",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 146,
+      "name": "柒食貳食堂",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 147,
+      "name": "泰順食堂",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 148,
+      "name": "古早茶坊",
+      "imageGroup": "black",
+      "districtInImage": "大安",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 149,
+      "name": "木日山咖啡",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 150,
+      "name": "生活在他方",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 151,
+      "name": "如意甜品",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 152,
+      "name": "Book Bar",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 153,
+      "name": "21號萬隆漫畫",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 154,
+      "name": "河童家かっぱや",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 155,
+      "name": "鴻記蔥油餅",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 156,
+      "name": "柔兒手工水餃",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 157,
+      "name": "帝騰鞋店",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 158,
+      "name": "阿枝米粉湯",
+      "imageGroup": "black",
+      "districtInImage": "文山",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 159,
+      "name": "九月茶餐廳",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    },
+    {
+      "index": 160,
+      "name": "司康中毒",
+      "imageGroup": "black",
+      "districtInImage": "大同",
+      "requestedTypes": [
+        "台派"
+      ]
+    }
+  ]
+}
