@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-08",
+  "baseCommit": "6d079f6f22fbb090e98fd72a5a3e7fff10811376",
+  "backupBranch": "backup/before-taipai-links-20261208",
+  "originalSpotCount": 1418,
+  "newSpotCount": 7,
+  "updatedExistingCount": 0,
+  "totalSpotCount": 1425,
+  "cacheVersion": "taipai-links-20261208",
+  "items": [
+    {
+      "inputName": "Mo’s Kitchen",
+      "canonicalName": "Mo's Kitchen 亮萌私房料理",
+      "action": "新增",
+      "shareUrl": "https://share.google/71tDaFBUeAbue90Hh",
+      "evidenceUrls": [
+        "https://share.google/71tDaFBUeAbue90Hh",
+        "https://team-taiwan.app/stores/台北市/北投區/分類/餐飲美食/"
+      ],
+      "statusVerification": "Google店家頁顯示11:30開始營業；目前北投新址，非逸仙路舊址。",
+      "address": "台北市北投區大業路554號1樓",
+      "coords": [
+        25.135258,
+        121.496915
+      ],
+      "coordinateSource": "Google 地圖店家頁：25.135258,121.496915；2026-12-08查證",
+      "geocodeMatchedAddress": null,
+      "nearbyExistingNames": []
+    },
+    {
+      "inputName": "北投甜甜圈",
+      "canonicalName": "北投甜甜圈 DoDo.Donut 生ドーナッ専売",
+      "action": "新增",
+      "shareUrl": "https://share.google/Wu2ST31a73r3tMEmW",
+      "evidenceUrls": [
+        "https://share.google/Wu2ST31a73r3tMEmW",
+        "https://www.tatlerasia.com/dining/food/top-10-best-donut-places-in-taiwan-zh-hant",
+        "https://www.popdaily.com.tw/forum/food/1615701"
+      ],
+      "statusVerification": "2026食記與使用者提供的Google店家名稱、地址交叉對應。",
+      "address": "台北市北投區大同街203之2號",
+      "coords": [
+        25.137606824347,
+        121.499107518
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "geocodeMatchedAddress": "台北市北投區中庸里大同街203之2號, 11249",
+      "nearbyExistingNames": []
+    },
+    {
+      "inputName": "Parasite Coffee",
+      "canonicalName": "Parasite Coffee 寄生咖啡",
+      "action": "新增",
+      "shareUrl": "https://share.google/WMPx2Zss0cwuDCASj",
+      "evidenceUrls": [
+        "https://share.google/WMPx2Zss0cwuDCASj",
+        "https://linktr.ee/parasitecoffee",
+        "https://www.accupass.com/event/2608221620251852801937",
+        "https://www.ubereats.com/tw/store/寄生咖啡/Z9l3NY6_WUmkLcxFIFTwbQ"
+      ],
+      "statusVerification": "官方Linktree與2026活動頁、外送菜單確認常態咖啡吧；活動頁載明B1。",
+      "address": "台北市士林區中山北路五段505巷44弄2號B1",
+      "coords": [
+        25.093404774132,
+        121.526570572297
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "geocodeMatchedAddress": "台北市士林區福林里中山北路五段505巷44弄2號, 11163",
+      "nearbyExistingNames": []
+    },
+    {
+      "inputName": "珈飛咖啡小賣所",
+      "canonicalName": "珈飛咖啡小賣所 Coffee stand139",
+      "action": "新增",
+      "shareUrl": "https://share.google/OVUhGPyKwL1R9u1LT",
+      "evidenceUrls": [
+        "https://share.google/OVUhGPyKwL1R9u1LT",
+        "https://team-taiwan.app/stores/台北市/大同區/分類/咖啡店/"
+      ],
+      "statusVerification": "現行商家名錄地址與使用者Google分享正式名稱交叉對應。",
+      "address": "台北市大同區寧夏路139號",
+      "coords": [
+        25.060932736407,
+        121.514411280637
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "geocodeMatchedAddress": "台北市大同區民權里寧夏路139號, 10358",
+      "nearbyExistingNames": []
+    },
+    {
+      "inputName": "PuffMomo餅乾泡芙",
+      "canonicalName": "PuffuMomo 餅乾泡芙",
+      "action": "新增",
+      "shareUrl": "https://share.google/e0HKEZq01GzKh6gmr",
+      "evidenceUrls": [
+        "https://share.google/e0HKEZq01GzKh6gmr",
+        "https://www.findglocal.com/TW/Taipei/204243-7/genre/187153754656815/Dessert%2BShops/12"
+      ],
+      "statusVerification": "店家社群鏡像載明全家前廣場攤位；Google分享解析正式拼法為PuffuMomo。營業日不同版本有差異，不寫死時段。",
+      "address": "台北市大同區迪化街一段48號前廣場",
+      "coords": [
+        25.055046335354,
+        121.509777429285
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "geocodeMatchedAddress": "台北市大同區永樂里迪化街一段48號, 10344",
+      "nearbyExistingNames": []
+    },
+    {
+      "inputName": "Gauza Cafe安安咖啡",
+      "canonicalName": "Gauza 安安咖啡",
+      "action": "新增",
+      "shareUrl": "https://share.google/7Hcuc2MNskY7BtSVB",
+      "evidenceUrls": [
+        "https://share.google/7Hcuc2MNskY7BtSVB",
+        "https://www.instagram.com/gauza_hostel/"
+      ],
+      "statusVerification": "Google店家頁顯示09:30開始營業；已排除板橋同名店與錯誤轉載。",
+      "address": "台北市萬華區長沙街二段88號1樓",
+      "coords": [
+        25.040367,
+        121.5049
+      ],
+      "coordinateSource": "Google 地圖店家頁：25.040367,121.5049；2026-12-08查證",
+      "geocodeMatchedAddress": null,
+      "nearbyExistingNames": []
+    },
+    {
+      "inputName": "豆莢 Teugiab",
+      "canonicalName": "豆莢 Teugiab",
+      "action": "新增",
+      "shareUrl": "https://share.google/wX7JmT3iJPdV76UeT",
+      "evidenceUrls": [
+        "https://share.google/wX7JmT3iJPdV76UeT",
+        "https://team-taiwan.app/stores/台北市/大安區/分類/餐飲美食/",
+        "https://choco-party.flavornews.com.tw/brand/24"
+      ],
+      "statusVerification": "商家名錄現址與巧克力展品牌介紹交叉確認；對應截圖「文昌街豆莢甜點」。",
+      "address": "台北市大安區文昌街274號1樓",
+      "coords": [
+        25.032148316983,
+        121.556521626914
+      ],
+      "coordinateSource": "Esri World Geocoding Service：PointAddress（門牌定位）",
+      "geocodeMatchedAddress": "台北市大安區通化里文昌街274號, 10679",
+      "nearbyExistingNames": []
+    },
+    {
+      "inputName": "二花早餐店",
+      "action": "未收錄",
+      "shareUrl": "https://share.google/GNIp6haEK32W9THGQ",
+      "reason": "地址已確認為光明路19號，但Esri只回傳StreetAddress街段插值；Google本次遇到異常流量限制，未取得可靠店家座標，暫緩收錄。"
+    },
+    {
+      "inputName": "鴻記蔥油餅",
+      "action": "未收錄",
+      "shareUrl": "https://share.google/y7eW0LnH6F5ON3uVa",
+      "reason": "近期食記記載景中街10號，外送頁記載9號；Google本次存取受限，未排除攤位入口差異，暫緩收錄。"
+    },
+    {
+      "inputName": "柔兒手工水餃",
+      "action": "未收錄",
+      "shareUrl": "https://share.google/wrcjHctcsphHFMWpI",
+      "reason": "公開資料仍只有景文街17號後面；未取得可核實的攤位入口座標，不以17號門牌代替後方攤位。"
+    }
+  ],
+  "limitations": [
+    "Google搜尋出現明確異常流量驗證，本次停止該來源，不繞過驗證。",
+    "Esri只採PointAddress且分數100，不使用街段插值。",
+    "門牌定位不是攤位中心；PuffuMomo以48號門牌定位，地址明列前廣場。",
+    "手機375×812與互動地圖未完成實機驗證；此環境無調整瀏覽器尺寸能力，線上卡片與篩選另行驗證。"
+  ]
+}

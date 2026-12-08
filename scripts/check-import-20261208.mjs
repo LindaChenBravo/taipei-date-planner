@@ -16,7 +16,7 @@ const names = new Set();
 let changed = 0;
 
 assert.equal(original.length, report.originalSpotCount);
-assert.equal(current.length, original.length + report.newSpotCount);
+assert.ok(current.length >= original.length + report.newSpotCount);
 for (const [i, before] of original.entries()) {
   const after = current[i];
   assert.equal(after.name, before.name, `原店名或順序改變：${before.name}`);
@@ -59,5 +59,5 @@ for (const item of report.items) {
   if (item.action === '未收錄') assert.ok(item.reason);
 }
 assert.deepEqual(totals, report.counts);
-assert.ok(html.includes('data/spots.js?v=nangang-taipai-20261208'));
+assert.ok(/data\/spots\.js\?v=[a-z0-9-]+-\d{8}/.test(html));
 console.log(`匯入檢查通過：原有${original.length}筆完整保留、新增${report.newSpotCount}筆、補強${changed}筆；160筆皆可追溯。`);

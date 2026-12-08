@@ -1,0 +1,36 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {runInNewContext} from 'node:vm';
+const root = new URL('../', import.meta.url);
+const read = path => readFileSync(new URL(path, root), 'utf8');
+const evaluate = source => JSON.parse(JSON.stringify(runInNewContext(source + '; spots')));
+const report = JSON.parse(read('data/imports/taipai-links-20261208.json'));
+const before = evaluate(execFileSync('git', ['show', `${report.baseCommit}:data/spots.js`], {cwd: root, encoding: 'utf8'}));
+const current = evaluate(read('data/spots.js'));
+assert.equal(before.length, 1418);
+assert.deepEqual(current.slice(0, before.length), before, '既有資料必須逐欄、依原順序完整保留');
+assert.ok(current.length >= report.totalSpotCount);
+const added = current.slice(before.length, report.totalSpotCount);
+assert.equal(added.length, 7);
+const normalized = s => s.normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu, '');
+const names = current.map(s => normalized(s.name));
+assert.equal(new Set(names).size, names.length, '不得重複店名');
+for (const spot of added) {
+  const audit = report.items.find(i => i.canonicalName === spot.name);
+  assert.ok(audit && audit.action === '新增');
+  assert.ok(spot.type.includes('台派'));
+  assert.ok(spot.note.length <= 50);
+  assert.ok(spot.address.startsWith('台北市'));
+  assert.ok(spot.coords.length === 2 && spot.coords.every(Number.isFinite));
+  assert.ok(spot.coords[0] > 24.9 && spot.coords[0] < 25.3 && spot.coords[1] > 121.4 && spot.coords[1] < 121.7);
+  assert.deepEqual(spot.coords, audit.coords);
+  assert.ok(new URL(spot.mapUrl).searchParams.get('query').includes(spot.address));
+  assert.ok(!['hours', 'sourceUrl', 'reviewUrl', 'officialUrl'].some(k => k in spot));
+  assert.ok(audit.evidenceUrls.length >= 2 && audit.statusVerification);
+  assert.ok(!spot.coordinateSource.includes('StreetAddress'));
+}
+assert.equal(report.items.length, 10);
+assert.equal(report.items.filter(i => i.action === '未收錄' && i.reason).length, 3);
+assert.ok(read('index.html').includes('spots.js?v=' + report.cacheVersion));
+console.log('檢查通過：原有1418筆完整保留、新增7筆、暫緩3家；新增卡片均有台派、查證來源及可靠座標。');
