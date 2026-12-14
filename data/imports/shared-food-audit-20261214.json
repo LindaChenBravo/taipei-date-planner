@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-14",
+  "sourceHead": "e15d09b2d701901f6af78d5e88c7c2672e8bd6ee",
+  "before": 1425,
+  "after": 1427,
+  "added": [
+    {
+      "name": "原汁牛肉麵（車路頭街）",
+      "area": "三重",
+      "type": [
+        "美食"
+      ],
+      "note": "紅燒湯頭帶中藥香，可搭牛腱切片與辣拌小黃瓜；內用、外帶都先在門外點餐。",
+      "address": "新北市三重區車路頭街180號",
+      "coords": [
+        25.0772981,
+        121.4835767
+      ],
+      "mapUrl": "https://www.google.com/maps?cid=16078735728817863291",
+      "sourceUrl": "https://sites.google.com/rivegauche.org.tw/online-sanchongmuseum/三蘆知識學/地方學特色課程/三重埔飲食文化餐訪團/原汁牛肉麵",
+      "coordinateSource": "Google Maps 店家頁及公開清單，2026-12-14 核對"
+    },
+    {
+      "name": "杏日製茶",
+      "area": "板橋",
+      "type": [
+        "飲品"
+      ],
+      "note": "供應原葉茶、鮮果茶與奶茶，可試鳳春冰茶、甘蔗拾春青，也有無咖啡因飲品。",
+      "address": "新北市板橋區文化路一段343號1樓",
+      "coords": [
+        25.02092,
+        121.466496
+      ],
+      "mapUrl": "https://www.google.com/maps?cid=4573253249246752022",
+      "sourceUrl": "https://www.ubereats.com/store/杏日製茶/MIddP52gWtqHC9KhHBIexA",
+      "coordinateSource": "Google Maps 店家頁及公開清單，2026-12-14 核對"
+    }
+  ],
+  "checks": [
+    "Complete Maps payload: 128 rows equals reported 128; unique CIDs; all names, addresses and coordinates valid",
+    "Latest main and baseline inspected; current records retained in original order and content",
+    "Previous successful run reported 126; current first two additions dated after that run",
+    "CID, exact name, nearby coordinates and address identity checked",
+    "Google Maps individual place data confirms both names, addresses, coordinates and scheduled opening; third-party lookup returned different noodle and tea shops and was not used",
+    "Source descriptions checked against Sanchong Community University interview and current Uber Eats tea menu",
+    "No unsupported branch names, no inferred Taiwan tag",
+    "Two added notes <=50 characters; JavaScript syntax and preservation checks passed"
+  ],
+  "limitations": [
+    "Exact previous successful Maps snapshot unavailable; historical count and addition timestamps used as supporting comparison",
+    "Repository check-data.mjs still incorrectly requires the removed hours field; unchanged baseline already fails. Scoped validation used without changing unrelated script.",
+    "Cloud browser cannot render interactive map in current environment; existing search interface works. Mobile viewport resizing not supported by browser API."
+  ],
+  "verificationNotes": [
+    "Beef Uber Eats listing says platform closed since 2026-07-25; this is not treated as physical closure. Google Maps actual CID currently returns scheduled opening at 11:00, matching address at 180."
+  ]
+}
